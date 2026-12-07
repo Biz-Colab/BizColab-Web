@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ingrid's 30-Day Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif&display=swap">
+<style>
+/* VOICE warm, short, personal: a free plan for one founder, read in three minutes, no pitch
+   IDEA a brand guidelines board, her own trade, that completes itself one week at a time
+   PICTURE an interactive brand board; week tabs add tiles (type, site, book case, reviews, post grid); dashed outlines show what's to come
+   COLOUR BizColab blue #0071e3 field, white, ink #0a0b0f, mist #f4f5f8; orange #ff8a00 accent inside the board only
+   TYPE Instrument Serif display + Geist text (BizColab brand)
+   LAYOUT sticky nav; hero: hello + about me left, board + week tabs right; phone: title, board, about me */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0b0f);--ink:light-dark(#0a0b0f,#f2f3f6);--mut:light-dark(#5b5b61,#a7a8ad);--mist:light-dark(#f4f5f8,#14161c);--line:light-dark(#dfe1e6,#2a2d35);--blue:light-dark(#0071e3,#2f8cff);--field:light-dark(#0071e3,#0b2a55);--bar:light-dark(rgba(255,255,255,.92),rgba(10,11,15,.92))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.4vw,64px)}
+h2{font-size:clamp(34px,4vw,48px);margin-bottom:22px}
+h3{text-wrap:balance}
+p{margin:0 0 10px;text-wrap:pretty}
+nav{position:sticky;top:0;z-index:5;background:var(--bar);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav .brand{font-weight:700;margin-right:auto}
+nav a{color:var(--mut);text-decoration:none;font-size:15px;padding:8px 2px;border-bottom:2px solid transparent}
+nav a.on{color:var(--ink);border-color:var(--blue)}
+nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--blue);width:0}
+.read{font-size:13px;color:var(--mut)}
+.hero{background:var(--field);color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"lead board" "me board";gap:0 clamp(24px,4vw,56px)}
+.lead{grid-area:lead;align-self:end}
+.right{grid-area:board;align-self:center}
+.hgrid>.me{grid-area:me;align-self:start}
+.hi{font-size:19px;color:#dce9ff;margin-bottom:12px}
+.sub2{color:#e6f0ff;font-size:19px;margin-top:16px;max-width:46ch}
+.me{display:flex;gap:16px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.3)}
+.me p{color:#e6f0ff;font-size:17px}
+.me b{color:#fff}
+img.av{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;background:#fff}
+.card{background:#fff;color:#0a0b0f;border-radius:20px;padding:clamp(14px,2vw,22px)}
+.board{position:relative;aspect-ratio:16/10}
+.board svg{position:absolute;inset:0;width:100%;height:100%}
+.hint{display:flex;align-items:center;gap:8px;margin:14px 0 0;font-size:16px;font-weight:600;color:#0071e3}
+.hint svg{width:20px;height:20px;flex:none}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 12px}
+.tab{position:relative;font:inherit;font-size:15px;font-weight:600;min-height:48px;border-radius:12px;border:1px solid #d6d9e0;background:#f4f5f8;color:#0a0b0f;cursor:pointer;padding:6px 8px;line-height:1.2}
+.tab small{display:block;font-weight:400;color:#5b5b61;font-size:13px}
+.tab[aria-selected=true]{background:#0071e3;border-color:#0071e3;color:#fff}
+.tab[aria-selected=true] small{color:#dce9ff}
+.tab:focus-visible{outline:3px solid #0a0b0f;outline-offset:2px}
+.tab.nudge::after{content:"";position:absolute;inset:-4px;border-radius:15px;border:2px solid #0071e3;animation:pulse 1.6s ease-out infinite}
+@keyframes pulse{0%{opacity:.9;transform:scale(.98)}100%{opacity:0;transform:scale(1.06)}}
+.panel h3{margin:0 0 4px;font-size:19px}
+.panel p{color:#3f3f45;font-size:17px;margin:0}
+.panel .end{margin-top:8px;color:#0071e3;font-weight:600}
+.nextw{font:inherit;font-size:15px;font-weight:600;margin-top:12px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#0a0b0f;color:#fff;cursor:pointer}
+.nextw:focus-visible{outline:3px solid #0071e3;outline-offset:2px}
+.tile{transition:opacity .45s ease,transform .45s ease;transform-box:fill-box;transform-origin:center}
+.tile.off{opacity:0;transform:scale(.88)}
+.ghost{fill:none;stroke:#9aa0ab;stroke-width:2;stroke-dasharray:6 6;opacity:.7;transition:opacity .3s}
+.ghost.off{opacity:0}
+.saw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px)}
+.col{border-radius:20px;padding:clamp(20px,3vw,30px)}
+.col.good{background:var(--field);color:#fff}
+.col.gap{background:var(--mist);border:1px solid var(--line)}
+.col h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:30px;line-height:1.1;margin:0 0 14px}
+.col ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.col li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;font-size:17px}
+.col li svg{width:26px;height:26px}
+.col.good li{color:#e6f0ff}
+.col.good b{color:#fff}
+.quote{margin:20px 0 0;font-size:16px;color:var(--mut)}
+.mist{background:var(--mist)}
+.lead2{color:var(--mut);font-size:18px;margin:-8px 0 18px;max-width:60ch}
+.track{display:flex;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.meter{flex:1 1 220px;height:12px;border-radius:999px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--blue);transition:width .4s ease}
+.count{font-weight:600;white-space:nowrap}
+.reset{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.reset:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.moves{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.mv{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px;cursor:pointer}
+.mv input{width:24px;height:24px;margin:2px 0 0;accent-color:#0071e3;cursor:pointer}
+.mv b{display:block;font-size:18px;margin-bottom:2px;text-wrap:balance}
+.mv span{display:block;color:var(--mut);font-size:16.5px}
+.mv em{font-style:normal;font-size:13px;font-weight:600;color:var(--blue);display:block;margin-bottom:4px}
+.mv:has(input:checked){border-color:var(--blue)}
+.mv:has(input:checked) b{text-decoration:line-through;text-decoration-color:var(--blue)}
+.mv:has(input:focus-visible){outline:3px solid var(--blue);outline-offset:2px}
+.klt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.k{background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:22px}
+.k strong{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,56px);line-height:1;color:var(--blue);display:block;margin-bottom:8px}
+.k span{display:block;font-size:17px}
+.k small{display:block;margin-top:10px;font-size:15px;color:var(--mut)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.r{display:block;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.r b{display:block;margin-bottom:4px}
+a.r b::after{content:" ↗";color:var(--blue)}
+.r span{display:block;font-size:16.5px;color:var(--mut)}
+a.r:hover{border-color:var(--blue)}
+a.r:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.cta{background:#0a0b0f;color:#fff}
+.cta p{color:#c9cbd2;font-size:18px;max-width:46ch}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:#0071e3;color:#fff;text-decoration:none;font-weight:600;margin:14px 8px 10px 0}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.line{background:transparent;border:2px solid #fff}
+.cta .mail{color:#fff;font-weight:600}
+@media(max-width:900px){.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "board" "me";gap:24px}.hgrid>.me{margin-top:0}.read{display:none}.saw,.moves{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.res,.klt{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}nav a{font-size:14px}nav .brand{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile,.ghost,.meter i{transition:none}.tab.nudge::after{animation:none;opacity:.8}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <span class="brand">BizColab</span>
+    <a href="#plan" class="on">The plan</a>
+    <a href="#saw">What I saw</a>
+    <a href="#moves">Eight moves</a>
+    <a href="#klt">Know, like, trust</a>
+    <a href="#help">Free help</a>
+    <a href="#next">Next step</a>
+    <span class="read">3 min&nbsp;read</span>
+  </div>
+  <div class="prog" id="prog"></div>
+</nav>
+
+<header class="band hero" id="plan">
+  <div class="wrap hgrid">
+    <div class="lead">
+      <p class="hi">Hi Ingrid,</p>
+      <h1>Get seen. Thirty days, one piece at a&nbsp;time.</h1>
+      <p class="sub2">You can already do the work. Now more founders need to see it. Here’s the plan from our call, week by week, yours to&nbsp;keep.</p>
+    </div>
+    <div class="me">
+      <img class="av" src="/michael.jpg" alt="Michael Abraham" width="72" height="72">
+      <div>
+        <p><b>I’m Michael&nbsp;Abraham.</b> I ran a marketing and design firm for many years, have worked with nearly a thousand businesses, and now run&nbsp;BizColab.</p>
+        <p>You build brand systems for founders. This plan builds yours, so your own brand becomes the proof.</p>
+      </div>
+    </div>
+
+    <div class="right card">
+      <div class="board" role="img" aria-label="A brand board that fills in one tile at a time as each week is completed">
+        <svg viewBox="0 0 640 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="pap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfd"/><stop offset="1" stop-color="#eef0f4"/></linearGradient>
+            <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b8cff"/><stop offset="1" stop-color="#0058b8"/></linearGradient>
+            <linearGradient id="co" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffa733"/><stop offset="1" stop-color="#f07800"/></linearGradient>
+            <linearGradient id="dull" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9c6c0"/><stop offset="1" stop-color="#a9a59e"/></linearGradient>
+            <path id="star" d="M0 -7 L2 -2 L7 -2 L3 1.5 L4.5 7 L0 3.8 L-4.5 7 L-3 1.5 L-7 -2 L-2 -2Z"/>
+          </defs>
+          <rect x="14" y="18" width="616" height="372" rx="18" fill="#000" opacity=".08"/>
+          <rect x="8" y="10" width="616" height="372" rx="18" fill="url(#pap)" stroke="#dfe1e6"/>
+          <!-- ghosts -->
+          <rect class="ghost" data-w="2" x="28" y="200" width="180" height="164" rx="12"/>
+          <rect class="ghost" data-w="3" x="224" y="200" width="180" height="164" rx="12"/>
+          <rect class="ghost" data-w="4" x="420" y="200" width="186" height="164" rx="12"/>
+          <!-- week 1: type + swatches, live site -->
+          <g class="tile" data-w="1">
+            <rect x="28" y="30" width="250" height="152" rx="12" fill="#fff" stroke="#e3e5ea"/>
+            <text x="48" y="118" font-family="Instrument Serif, Georgia, serif" font-size="86" fill="#0a0b0f">Aa</text>
+            <rect x="160" y="60" width="96" height="9" rx="4.5" fill="#0a0b0f"/>
+            <rect x="160" y="78" width="78" height="7" rx="3.5" fill="#b9bcc4"/>
+            <rect x="160" y="92" width="88" height="7" rx="3.5" fill="#b9bcc4"/>
+            <circle cx="60" cy="152" r="14" fill="url(#bl)"/><circle cx="94" cy="152" r="14" fill="url(#co)"/><circle cx="128" cy="152" r="14" fill="#0a0b0f"/><circle cx="162" cy="152" r="14" fill="#f4f5f8" stroke="#d6d9e0"/>
+          </g>
+          <g class="tile" data-w="1">
+            <rect x="296" y="30" width="310" height="152" rx="12" fill="#fff" stroke="#e3e5ea"/>
+            <path d="M296 42a12 12 0 0 1 12-12h286a12 12 0 0 1 12 12v12H296z" fill="#eef0f4"/>
+            <circle cx="312" cy="42" r="4" fill="#ff8a00"/><circle cx="326" cy="42" r="4" fill="#f5c04a"/><circle cx="340" cy="42" r="4" fill="#5cc27a"/>
+            <rect x="314" y="68" width="150" height="12" rx="6" fill="#0a0b0f"/>
+            <rect x="314" y="88" width="120" height="7" rx="3.5" fill="#b9bcc4"/>
+            <rect x="314" y="101" width="132" height="7" rx="3.5" fill="#b9bcc4"/>
+            <rect x="314" y="122" width="86" height="26" rx="13" fill="#0071e3"/>
+            <rect x="482" y="66" width="106" height="98" rx="10" fill="url(#bl)"/>
+            <circle cx="535" cy="104" r="20" fill="#fff" opacity=".9"/>
+            <path d="M500 164 q35 -38 70 -14 l18 14z" fill="#fff" opacity=".35"/>
+          </g>
+          <!-- week 2: book cover before / after -->
+          <g class="tile" data-w="2">
+            <rect x="28" y="200" width="180" height="164" rx="12" fill="#fff" stroke="#e3e5ea"/>
+            <rect x="48" y="232" width="56" height="84" rx="3" fill="url(#dull)"/>
+            <rect x="56" y="246" width="40" height="5" rx="2.5" fill="#8f8b84"/>
+            <rect x="60" y="256" width="32" height="4" rx="2" fill="#8f8b84"/>
+            <path d="M112 274 h18 m-6 -6 l6 6 -6 6" stroke="#9aa0ab" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="139" y="226" width="58" height="96" rx="3" fill="#000" opacity=".15"/>
+            <rect x="136" y="222" width="58" height="96" rx="3" fill="url(#co)"/>
+            <rect x="136" y="222" width="7" height="96" fill="#000" opacity=".12"/>
+            <circle cx="168" cy="258" r="15" fill="#fff"/>
+            <rect x="148" y="286" width="40" height="6" rx="3" fill="#fff"/>
+            <rect x="153" y="298" width="30" height="4" rx="2" fill="#fff" opacity=".8"/>
+            <rect x="48" y="336" width="140" height="8" rx="4" fill="#0a0b0f"/>
+          </g>
+          <!-- week 3: reviews -->
+          <g class="tile" data-w="3">
+            <rect x="224" y="200" width="180" height="164" rx="12" fill="#fff" stroke="#e3e5ea"/>
+            <g id="rev"></g>
+          </g>
+          <!-- week 4: post grid -->
+          <g class="tile" data-w="4">
+            <rect x="420" y="200" width="186" height="164" rx="12" fill="#fff" stroke="#e3e5ea"/>
+            <g id="grid"></g>
+          </g>
+        </svg>
+      </div>
+      <p class="hint"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3v9.5l-1.8-1.8a1.5 1.5 0 0 0-2.1 2.1L7.5 17h7l1.5-6-5-1.2V3a2 2 0 0 0-4 0z" fill="#0071e3"/></svg>Tap each week to build the&nbsp;board</p>
+      <div class="tabs" role="tablist" aria-label="Thirty-day plan">
+        <button class="tab" role="tab" data-w="1" aria-selected="true">Week 1<small>Say it, show&nbsp;it</small></button>
+        <button class="tab" role="tab" data-w="2" aria-selected="false">Week 2<small>Tell the book&nbsp;story</small></button>
+        <button class="tab" role="tab" data-w="3" aria-selected="false">Week 3<small>Three&nbsp;founders</small></button>
+        <button class="tab" role="tab" data-w="4" aria-selected="false">Week 4<small>Post every&nbsp;day</small></button>
+      </div>
+      <div class="panel" role="tabpanel" aria-live="polite" id="panel"></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="saw">
+  <div class="wrap">
+    <h2>What I saw on our&nbsp;call</h2>
+    <div class="saw">
+      <div class="col good">
+        <h3>Already working</h3>
+        <ul>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#fff"/><path d="M8 13.5l3.5 3.5 6.5-7.5" stroke="#0071e3" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Good content.</b> Your design rebrand piece and the design thinking video stood&nbsp;out.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#fff"/><path d="M8 13.5l3.5 3.5 6.5-7.5" stroke="#0071e3" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>A real result.</b> A book that wasn’t selling on Amazon, and a brand system that connected it to its&nbsp;readers.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#fff"/><path d="M8 13.5l3.5 3.5 6.5-7.5" stroke="#0071e3" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>A clear audience.</b> Founders, and you know you want to help them&nbsp;scale.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#fff"/><path d="M8 13.5l3.5 3.5 6.5-7.5" stroke="#0071e3" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>You’re showing up.</b> You’ve joined your local entrepreneur community and have an event&nbsp;coming.</span></li>
+        </ul>
+      </div>
+      <div class="col gap">
+        <h3>Holding you back</h3>
+        <ul>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff8a00"/><path d="M13 7v7.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="19" r="1.7" fill="#fff"/></svg><span><b>No website yet.</b> A founder hiring a brand strategist will look for yours&nbsp;first.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff8a00"/><path d="M13 7v7.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="19" r="1.7" fill="#fff"/></svg><span><b>One story, told nowhere.</b> The book case lives in your head, not&nbsp;online.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff8a00"/><path d="M13 7v7.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="19" r="1.7" fill="#fff"/></svg><span><b>Posting once a week.</b> Too rarely for founders to remember&nbsp;you.</span></li>
+          <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff8a00"/><path d="M13 7v7.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="19" r="1.7" fill="#fff"/></svg><span><b>Waiting for perfect.</b> The site waits on video; posting waits on a system. Launch first, improve&nbsp;after.</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="quote">The one thing: more people need to know about you and understand what you&nbsp;offer.</p>
+  </div>
+</section>
+
+<section class="band mist" id="moves">
+  <div class="wrap">
+    <h2>Eight moves, in&nbsp;order</h2>
+    <p class="lead2">Tick them off as you go. Your ticks stay in this browser, so come back any&nbsp;time.</p>
+    <div class="track">
+      <div class="meter"><i id="fill"></i></div>
+      <span class="count" id="count">0 of 8 done</span>
+      <button class="reset" type="button" id="reset">Clear ticks</button>
+    </div>
+    <div class="moves" id="list"></div>
+  </div>
+</section>
+
+<section class="band" id="klt">
+  <div class="wrap">
+    <h2>Why it works: know, like,&nbsp;trust</h2>
+    <p class="lead2">Founders hire people they know, like and trust. Every move above builds one of the&nbsp;three.</p>
+    <div class="klt">
+      <div class="k"><strong>Know</strong><span>They have to see you. That’s daily content and telling everyone what you&nbsp;do.</span><small>Moves 1, 5 and&nbsp;6</small></div>
+      <div class="k"><strong>Like</strong><span>They relate to you and your thinking. That’s your story, your critiques, your&nbsp;process.</span><small>Moves 2, 3 and&nbsp;8</small></div>
+      <div class="k"><strong>Trust</strong><span>They believe you can solve their problem. That’s case studies and real&nbsp;reviews.</span><small>Moves 3, 4 and&nbsp;7</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band mist" id="help">
+  <div class="wrap">
+    <h2>Free help worth&nbsp;using</h2>
+    <p class="lead2">You don’t need to pay for any of this to start. Use these to move&nbsp;faster.</p>
+    <div class="res">
+      <a class="r" href="https://wisconsinsbdc.org/"><b>Wisconsin SBDC</b><span>Free, confidential business consulting and workshops across&nbsp;Wisconsin.</span></a>
+      <a class="r" href="https://www.score.org/"><b>SCORE</b><span>Free one-on-one mentoring from experienced business&nbsp;owners.</span></a>
+      <a class="r" href="https://business.google.com/us/business-profile/"><b>Google Business Profile</b><span>A free listing on Search and Maps, and the place to collect verified&nbsp;reviews.</span></a>
+      <a class="r" href="https://claude.ai/"><b>Claude</b><span>Build your site, brand guidelines and content drafts in&nbsp;minutes.</span></a>
+      <a class="r" href="https://www.behance.net/"><b>Behance</b><span>A free portfolio to show case studies until your site has&nbsp;more.</span></a>
+      <div class="r"><b>Your local chamber</b><span>You’re already in. Bring your one-liner and follow up within two&nbsp;days.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" id="next">
+  <div class="wrap">
+    <h2>Next step: send me your&nbsp;site</h2>
+    <p>When your website is live, send me the link. I’ll take a look and give you a quick reaction. Questions before then are welcome&nbsp;too.</p>
+    <a class="btn" href="mailto:michael@bizcolab.com?subject=My%20site%20is%20live">Send me your link</a>
+    <a class="btn line" href="mailto:michael@bizcolab.com?subject=A%20question%20about%20my%20plan">Ask a question</a>
+    <p>Or email <span class="mail">michael@bizcolab.com</span></p>
+  </div>
+</section>
+
+<script>
+{
+  const weeks={
+    1:{h:"Week 1: Say it, show it",p:"Write your one-line offer: “I help [type of founder] who [problem] get [result].” Then put up a one-page site built with your own brand system.",e:"You finish with a clear offer and a live website."},
+    2:{h:"Week 2: Tell the book story",p:"Turn the book cover into a full case study: before and after, the problem, what you built, what changed. Ask the author for a testimonial.",e:"You finish with your first case study, online."},
+    3:{h:"Week 3: Find three founders",p:"Message everyone you know. Offer three founders a low fee in exchange for honest feedback and a review on Google or LinkedIn.",e:"You finish with three projects underway."},
+    4:{h:"Week 4: Post every weekday",p:"A daily brand critique: one logo, cover or site, what works and what you’d change. Use AI to turn each into a post, a carousel and a short video.",e:"You finish with twenty posts out and a habit."}
+  };
+  const moves=[
+    ["Week 1","Write your one-line offer","Pick one type of founder to start. Use the line everywhere."],
+    ["Week 1","Get your website live","One page: offer, case study, how you work, book a call. Improve it as you go."],
+    ["Week 2","Publish the book case study","Before and after, the problem, the system, the result. Real numbers only if the author shares them."],
+    ["Week 3","Do three projects for reviews","Low fee for friends or contacts, in exchange for feedback and a verified review."],
+    ["Week 3","Message everyone you know","What you do now, who it’s for, and do they know a founder who needs it."],
+    ["Week 4","Post every weekday","Start with the daily brand critique. Five a week first, then grow it with AI."],
+    ["Any week","Show, don’t tell, on calls","After a discovery call, send a quick before and after of their brand within a day."],
+    ["Any week","Work the chamber event","Bring your one-liner, collect five names, follow up within two days with one useful idea."]
+  ];
+  const KEY='ingrid-plan-v1';
+  let done=[];
+  try{done=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){done=[]}
+  const list=document.getElementById('list');
+  list.innerHTML=moves.map((m,i)=>`<label class="mv" for="m${i}"><input type="checkbox" id="m${i}" data-i="${i}"><div><em>${i+1} · ${m[0]}</em><b>${m[1]}</b><span>${m[2]}</span></div></label>`).join('');
+  const boxes=[...list.querySelectorAll('input')];
+  const sync=()=>{
+    const n=boxes.filter(b=>b.checked).length;
+    document.getElementById('fill').style.width=(n/moves.length*100)+'%';
+    document.getElementById('count').textContent=n===moves.length?'All 8 done':`${n} of 8 done`;
+  };
+  boxes.forEach(b=>{b.checked=done.includes(+b.dataset.i);b.addEventListener('change',()=>{done=boxes.filter(x=>x.checked).map(x=>+x.dataset.i);try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}sync()})});
+  document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);done=[];try{localStorage.removeItem(KEY)}catch(e){}sync()});
+  sync();
+
+  let out='';
+  [[240,214,'#eef5ff'],[252,288,'#fff4e6']].forEach(([x,y,c],k)=>{
+    out+=`<rect x="${x}" y="${y}" width="${k?140:148}" height="62" rx="10" fill="${c}"/>`;
+    for(let s=0;s<5;s++)out+=`<use href="#star" x="${x+16+s*17}" y="${y+18}" fill="#f5b53d"/>`;
+    out+=`<rect x="${x+12}" y="${y+34}" width="${k?96:112}" height="6" rx="3" fill="#9aa0ab"/><rect x="${x+12}" y="${y+46}" width="${k?70:84}" height="6" rx="3" fill="#c4c8cf"/>`;
+  });
+  document.getElementById('rev').innerHTML=out;
+  const pal=['url(#bl)','url(#co)','#0a0b0f','#f4f5f8','url(#bl)','#ffe8cc','#0a0b0f','url(#co)','#dce9ff'];
+  let g='';
+  pal.forEach((c,i)=>{const x=436+(i%3)*52,y=214+Math.floor(i/3)*46;g+=`<rect x="${x}" y="${y}" width="46" height="40" rx="6" fill="${c}" stroke="#e3e5ea"/>`;if(i===4)g+=`<path d="M${x+18} ${y+12} l12 8 -12 8z" fill="#fff"/>`;if(i===0||i===8)g+=`<text x="${x+10}" y="${y+28}" font-family="Instrument Serif, Georgia, serif" font-size="22" fill="${i?'#0071e3':'#fff'}">Aa</text>`});
+  document.getElementById('grid').innerHTML=g;
+
+  const panel=document.getElementById('panel');
+  const tabs=[...document.querySelectorAll('.tab')];
+  let touched=false;
+  const show=w=>{
+    tabs.forEach(t=>{const on=+t.dataset.w===w;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
+    document.querySelectorAll('.tile').forEach(d=>d.classList.toggle('off',+d.dataset.w>w));
+    document.querySelectorAll('.ghost').forEach(d=>d.classList.toggle('off',+d.dataset.w<=w));
+    const d=weeks[w];
+    panel.innerHTML=`<h3>${d.h}</h3><p>${d.p}</p><p class="end">${d.e}</p><button class="nextw" type="button" data-go="${w<4?w+1:1}">${w<4?'See week '+(w+1)+' →':'Back to week 1'}</button>`;
+    tabs.forEach(t=>t.classList.toggle('nudge',!touched&&+t.dataset.w===w+1));
+  };
+  const pick=w=>{touched=true;show(w)};
+  panel.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)pick(+b.dataset.go)});
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>pick(+t.dataset.w));
+    t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:3))%4];n.focus();pick(+n.dataset.w)}});
+  });
+  show(1);
+
+  const links=[...document.querySelectorAll('nav a')];
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const prog=document.getElementById('prog');
+  const onScroll=()=>{
+    const h=document.documentElement;prog.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=0;secs.forEach((sec,i)=>{if(sec.getBoundingClientRect().top<=window.innerHeight*.4)cur=i});
+    if(h.scrollTop+h.clientHeight>=h.scrollHeight-4)cur=secs.length-1;
+    links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  };
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>
