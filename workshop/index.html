@@ -1,400 +1,830 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- MONTHLY UPDATE: change the date in 5 places, all marked "MONTHLY". Search the file for MONTHLY. -->
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PGZDKF5S');</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-55HDKWHJ0E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-55HDKWHJ0E');</script>
-
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Map Your Business in 3 Minutes | BizColab</title>
-<meta name="description" content="A free three-minute workshop from BizColab. Score your business on three questions and see where your one move is.">
+<title>Free Monthly Workshop: Could 30 minutes change your 2027? |&nbsp;BizColab</title>
+<meta name="description" content="BizColab’s free monthly workshop for founders and business owners. 30 minutes on Google Meet with business advisor Michael Abraham. Next: Monday, December 21, 5:30 PM PT."><!-- MONTHLY 1 -->
 <link rel="canonical" href="https://bizcolab.com/workshop/">
-<meta property="og:title" content="Map Your Business in 3 Minutes">
-<meta property="og:description" content="Score your business on three questions and see where your one move is. Free.">
+<meta property="og:title" content="Free monthly workshop for founders | BizColab">
+<meta property="og:description" content="30 minutes on Google Meet. See how the cohort works, find the part of your business to fix first, and ask Michael anything in the chat.">
 <meta property="og:url" content="https://bizcolab.com/workshop/">
-<meta property="og:image" content="https://bizcolab.com/og-home-v2.png">
+<meta property="og:image" content="https://bizcolab.com/workshop/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0a0a0a;--ink-2:#1d1d1f;--muted:#6e6e73;--line:#e6e9ef;--paper:#fff;--paper-2:#f5f5f7;--blue:#0a57ff;--blue-soft:#eaf1ff;--orange:#ff8c1a;--orange-soft:#fff3e4;--body:rgba(29,29,31,.74)}
+:root{--black:#07080b;--panel:#12141a;--edge:#262a34;--ink:#0a0a0a;--ink-2:#1d1d1f;--muted:#6e6e73;--line:#e6e9ef;--paper:#fff;--paper-2:#f5f5f7;--blue:#0a57ff;--blue-hi:#6fa0ff;--orange:#ff8c1a;--body:rgba(29,29,31,.78);--dim:rgba(255,255,255,.72)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{color-scheme:light}
-body{font-family:'Geist',system-ui,-apple-system,sans-serif;color:var(--ink-2);background:var(--paper);-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
-h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+html{color-scheme:light;scroll-behavior:smooth}
+body{font-family:'Geist',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;color:var(--ink-2);background:var(--paper);-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+h1,h2,h3,.lead,.small,.rs p,.cards b,.cards button>span,.say,.sub,.oc h3{text-wrap:balance}
+p{text-wrap:pretty}
 .nw{white-space:nowrap}
-em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--blue)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-@media(min-width:640px){.wrap{padding:0 24px}}
-
-/* progress */
-.prog{padding:28px 0 0}
-.prog-in{display:flex;align-items:center;gap:14px}
-.prog-t{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
-.prog-bar{flex:1;height:6px;border-radius:999px;background:var(--paper-2);overflow:hidden}
-.prog-fill{display:block;height:100%;width:0;border-radius:999px;background:var(--orange);transition:width .4s ease}
-.prog[hidden]{display:none}
-
-/* steps */
-.step{display:none;padding:clamp(28px,6vh,64px) 0 clamp(40px,8vh,88px);min-height:68vh}
-.step.on{display:block}
-.step.on .a{animation:up .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*80ms)}
-@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--blue)}
+.dark em,.band em{color:var(--blue-hi)}
+.band em{color:#fff;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:4px;text-underline-offset:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+@media(min-width:640px){.wrap{padding:0 28px}}
+section{padding:clamp(64px,9vw,120px) 0;scroll-margin-top:56px}
+.light{background:var(--paper-2)}
+.dark{background:var(--black);color:#fff}
 .center{text-align:center}
 .center .lead{margin-left:auto;margin-right:auto}
-.label{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-h1{font-size:clamp(40px,7vw,84px);font-weight:700;letter-spacing:-.05em;line-height:1;color:var(--ink)}
-h2{font-size:clamp(30px,4.6vw,52px);font-weight:700;letter-spacing:-.045em;line-height:1.05;color:var(--ink)}
-.lead{margin-top:16px;font-size:clamp(17px,1.9vw,21px);line-height:1.5;color:var(--body);max-width:640px}
-.hero{position:relative}
-.glow{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:720px;max-width:100%;height:720px;border-radius:50%;background:radial-gradient(closest-side,#d6e6ff 0%,#ffe9cf 45%,transparent 72%);opacity:.8;pointer-events:none}
-.hero>*:not(.glow){position:relative}
-
-/* start form */
-.start{margin:30px auto 0;max-width:560px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.start input{font-family:inherit;font-size:16px;padding:15px 18px;border-radius:14px;border:1px solid #cfd5df;background:#fff;color:var(--ink);width:100%;min-width:0}
-.start input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
-.start input[aria-invalid=true]{border-color:#e5484d}
-.start .btn{grid-column:1/-1}
-.err{grid-column:1/-1;font-size:14px;font-weight:600;color:#c4320a;text-align:left}
-.err[hidden]{display:none}
-.small{margin-top:14px;font-size:14px;color:var(--muted)}
-.btn{font-family:inherit;display:inline-flex;justify-content:center;align-items:center;min-height:52px;padding:14px 28px;border-radius:999px;background:var(--orange);color:#fff;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer}
-.btn:hover{background:#ef7a05}
-.btn[disabled]{background:#d9dce3;color:#fff;cursor:not-allowed}
-.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.btn.ghost:hover{background:var(--paper-2)}
-.navrow{display:flex;gap:10px;align-items:center;margin-top:32px;flex-wrap:wrap}
+.label{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.dark .label{color:var(--blue-hi)}
+h1{font-size:clamp(46px,8.6vw,112px);font-weight:700;letter-spacing:-.055em;line-height:.96;color:#fff}
+h2{font-size:clamp(34px,5.4vw,66px);font-weight:700;letter-spacing:-.05em;line-height:1.02;color:var(--ink)}
+.dark h2{color:#fff}
+.lead{margin-top:22px;font-size:clamp(20px,2.3vw,26px);line-height:1.45;color:var(--body);max-width:720px}
+.dark .lead{color:var(--dim)}
+.btn{font-family:inherit;display:inline-flex;justify-content:center;align-items:center;min-height:58px;padding:15px 34px;border-radius:999px;background:var(--orange);color:#111;font-weight:700;font-size:17.5px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#ffa033}
+.btn.sm{min-height:36px;padding:6px 16px;font-size:14px}
+.btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn.line:hover{background:rgba(255,255,255,.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.navrow{display:flex;gap:12px;align-items:center;margin-top:38px;flex-wrap:wrap}
 .center .navrow{justify-content:center}
-.hint{font-size:14px;color:var(--muted)}
+.small{margin-top:14px;font-size:15px;color:var(--muted)}
+.dark .small{color:rgba(255,255,255,.55)}
 
-/* cards */
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
-.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
-.card{border:1px solid var(--line);border-radius:22px;padding:24px;background:#fff}
-.card h3{font-size:19px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
-.card p{margin-top:8px;font-size:15.5px;line-height:1.55;color:var(--body)}
-.card .k{display:block;font-family:'Instrument Serif',serif;font-style:italic;font-size:34px;line-height:1;color:var(--orange);margin-bottom:12px}
-.q p{font-size:19px;font-weight:500;letter-spacing:-.02em;line-height:1.35;color:var(--ink);margin-top:0}
-.q small{display:block;margin-top:16px;font-size:13px;font-weight:600;color:var(--ink)}
-.q small i{display:block;font-style:normal;font-weight:500;color:var(--muted);margin-top:2px}
-.foot{margin-top:18px;font-size:14px;color:var(--muted)}
+/* topbar */
+.topbar{position:sticky;top:0;z-index:20;height:50px;background:rgba(7,8,11,.82);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .wrap{height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.topbar .wrap>div{display:flex;align-items:center;gap:8px;flex:none}
+.brand{font-size:18px;font-weight:700;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.brand span{color:var(--blue-hi)}
+.notes-toggle{font-family:inherit;font-size:13px;font-weight:600;color:rgba(255,255,255,.7);background:transparent;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.notes-toggle:hover{background:rgba(255,255,255,.08)}
 
-/* question */
-.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,56px);align-items:center}
-.checks{list-style:none;margin-top:22px;display:grid;gap:12px}
-.checks li{position:relative;padding-left:32px;font-size:clamp(16px,1.6vw,18px);line-height:1.45;color:var(--ink-2)}
-.checks li::before{content:"";position:absolute;left:0;top:.2em;width:18px;height:18px;border-radius:50%;background:var(--blue-soft);border:2px solid var(--blue)}
-.score{border:1px solid var(--line);border-radius:26px;padding:28px 24px;background:var(--paper-2);text-align:center}
-.score .t{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.score .num{font-size:clamp(72px,10vw,112px);font-weight:700;letter-spacing:-.06em;line-height:1;color:var(--blue);margin:8px 0 2px;font-variant-numeric:tabular-nums}
-.score .say{font-size:16px;font-weight:500;color:var(--ink);min-height:1.5em}
-.picks{display:flex;gap:8px;justify-content:center;margin-top:18px}
-.picks button{flex:1;max-width:64px;min-height:52px;aspect-ratio:1;border-radius:16px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:20px;font-weight:600;color:var(--ink);cursor:pointer;transition:transform .15s,background .15s}
-.picks button:hover{transform:translateY(-2px)}
-.picks button.sel{background:var(--blue);border-color:var(--blue);color:#fff}
-.ends{display:flex;justify-content:space-between;margin-top:10px;font-size:12px;color:var(--muted)}
+/* concept notes (hidden unless switched on) */
+.why{display:none;margin-top:28px;padding:12px 16px;border:1px dashed #9fb4dd;border-radius:12px;background:rgba(111,160,255,.08);font-size:13.5px;line-height:1.5;color:#4a5876;text-align:left;max-width:780px}
+.dark .why,.band .why{color:#c9d6f2;border-color:rgba(255,255,255,.3)}
+.center .why{margin-left:auto;margin-right:auto}
+.why b{color:var(--blue);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;margin-right:6px}
+.dark .why b,.band .why b{color:#fff}
+body.notes .why{display:block}
+.tbd{margin-left:8px;border:1px dashed rgba(255,170,80,.7);border-radius:8px;padding:1px 7px;color:#ffb866;font-weight:600;font-size:13px;white-space:nowrap;font-style:normal}
+.tbd.on-light{border-color:#f0a556;color:#9a4b00;background:#fff3e4}
+body:not(.notes) .tbd{display:none}
 
-/* result */
-.rows{margin-top:28px;display:grid;gap:12px}
-.row{display:grid;grid-template-columns:minmax(150px,290px) 1fr 40px;gap:16px;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:18px;background:#fff}
-.row.low{border-color:var(--orange);background:var(--orange-soft)}
-.row .n{font-size:17px;font-weight:600;color:var(--ink)}
-.row .track,.row .fill{display:block}
-.row .track{height:12px;border-radius:999px;background:var(--paper-2);overflow:hidden}
-.row.low .track{background:#fff}
-.row .fill{height:100%;width:0;border-radius:999px;background:var(--blue);transition:width .8s cubic-bezier(.2,.8,.2,1)}
-.row.low .fill{background:var(--orange)}
-.row .v{font-size:20px;font-weight:700;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
-.move{margin-top:20px;padding:24px;border-radius:22px;background:var(--blue-soft)}
-.move .t{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
-.move h3{margin-top:8px;font-size:clamp(20px,2.4vw,26px);font-weight:600;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
-.move p{margin-top:8px;font-size:17px;line-height:1.5;color:var(--body);max-width:720px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(64px,10vw,128px) 0 clamp(52px,7vw,88px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(620px 420px at 22% 8%,rgba(10,87,255,.42),transparent 70%),radial-gradient(560px 380px at 84% 96%,rgba(255,140,26,.22),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero .lead{font-size:clamp(21px,2.6vw,30px);line-height:1.4;max-width:760px;color:rgba(255,255,255,.8)}
+.when{margin-top:28px;font-size:18px;font-weight:600;color:#fff}
+.when i{font-style:normal;font-weight:500;color:var(--dim);margin-left:8px}
+.proofline{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:clamp(44px,6vw,72px);padding-top:26px;border-top:1px solid rgba(255,255,255,.12);font-size:15.5px;color:var(--dim)}
+.proofline b{color:#fff;font-weight:600;margin-right:6px}
 
-/* ticker */
-.ticker{margin-top:22px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ticker-in{display:flex;gap:12px;width:max-content;animation:tick 38s linear infinite}
-.ticker:hover .ticker-in{animation-play-state:paused}
-.ticker span{flex:none;white-space:nowrap;padding:10px 18px;border-radius:999px;background:var(--paper-2);font-size:15px;font-weight:500;color:var(--ink)}
-.ticker span b{font-weight:600;color:var(--blue);margin-left:8px}
-@keyframes tick{to{transform:translateX(-50%)}}
+/* outcomes */
+.outs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}
+.oc{border-radius:26px;padding:clamp(26px,3.4vw,40px);background:var(--paper-2);border:1px solid var(--line)}
+.oc .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.oc h3{margin-top:20px;font-size:clamp(27px,3.2vw,38px);font-weight:700;letter-spacing:-.045em;line-height:1.05;color:var(--ink)}
+.oc p{margin-top:12px;font-size:clamp(18px,1.9vw,20.5px);line-height:1.5;color:var(--body)}
+.oc:last-child{background:var(--ink);border-color:var(--ink)}
+.oc:last-child .n{background:var(--orange);color:#111}
+.oc:last-child h3{color:#fff}
+.oc:last-child p{color:var(--dim)}
 
-.again{display:inline-block;margin-top:22px;font-family:inherit;font-size:14px;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer}
+/* statement band */
+.band{background:var(--blue);color:#fff;padding:clamp(64px,9vw,120px) 0}
+.say{font-size:clamp(36px,6vw,80px);font-weight:700;letter-spacing:-.055em;line-height:1.02;max-width:980px}
+.sub{margin-top:26px;font-size:clamp(21px,2.5vw,30px);font-weight:500;line-height:1.35;color:rgba(255,255,255,.88);max-width:760px}
 
-@media(prefers-reduced-motion:reduce){.step.on .a{animation:none}.row .fill,.prog-fill{transition:none}.ticker-in{animation:none;flex-wrap:wrap;width:auto}}
+/* stuck cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.cards button{font-family:inherit;text-align:left;display:flex;flex-direction:column;gap:10px;min-height:168px;padding:26px 24px;border-radius:22px;border:1.5px solid #dcdfe6;background:#fff;color:var(--ink);cursor:pointer;position:relative;transition:transform .15s,border-color .15s,background .15s}
+.cards button::after{content:"";position:absolute;top:22px;right:22px;width:24px;height:24px;border-radius:50%;border:1.5px solid #cfd5df;display:grid;place-items:center;font-size:14px;font-weight:800}
+.cards button:hover{border-color:var(--blue);transform:translateY(-2px)}
+.cards button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cards b{display:block;padding-right:34px;font-size:clamp(22px,2.4vw,27px);font-weight:700;letter-spacing:-.035em;line-height:1.1}
+.cards button>span{display:block;font-size:17px;line-height:1.45;color:var(--body)}
+.cards button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff;transform:none}
+.cards button[aria-pressed=true]>span{color:var(--dim)}
+.cards button[aria-pressed=true]::after{content:"✓";background:var(--orange);border-color:var(--orange);color:#111}
+.answer{margin-top:16px}
+.answer:empty{display:none}
+.answer .box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;border-radius:22px;padding:26px 28px;background:var(--blue);color:#fff}
+.answer p{flex:1 1 420px;font-size:clamp(20px,2.3vw,25px);font-weight:600;letter-spacing:-.02em;line-height:1.35}
+
+/* why a group */
+.pp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:44px}
+.p3{border-radius:24px;padding:clamp(26px,3vw,34px);background:var(--panel);border:1px solid var(--edge)}
+.p3 small{display:block;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+.p3 h3{margin-top:12px;font-size:clamp(25px,2.8vw,32px);font-weight:700;letter-spacing:-.04em;line-height:1.08;color:#fff}
+.p3 p{margin-top:12px;font-size:18px;line-height:1.55;color:var(--dim)}
+.rhead{margin-top:clamp(52px,7vw,80px);font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.research{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.rs{border-radius:22px;padding:26px 24px;background:transparent;border:1px solid var(--edge)}
+.rs b{display:block;font-size:clamp(46px,6vw,76px);font-weight:700;letter-spacing:-.055em;line-height:.95;color:var(--blue-hi)}
+.rs p{margin-top:12px;font-size:17.5px;line-height:1.45;color:rgba(255,255,255,.9)}
+.rs cite{display:block;margin-top:16px;font-style:normal;font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.5)}
+
+/* agenda */
+.bar{display:flex;height:52px;border-radius:14px;overflow:hidden;gap:3px;margin-top:40px}
+.bar i{display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums;min-width:0}
+.bar .me{background:var(--orange);color:#111}
+.bar .you{background:var(--blue)}
+.bar .you2{background:#3d7bff}
+.rows{margin-top:22px;border-top:1px solid #dcdfe6}
+.row{display:grid;grid-template-columns:92px 1fr auto;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid #dcdfe6}
+.row .t{font-size:15.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.row h3{font-size:clamp(19px,2.2vw,23px);font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.row .who{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);white-space:nowrap}
+.row.m .who{color:#c25e00}
+
+/* quotes */
+mark{background:linear-gradient(transparent 56%,#ffd3a1 56%);color:inherit;font-weight:700;padding:0 .06em}
+.feature{position:relative;margin-top:44px;border-radius:30px;padding:clamp(34px,6vw,72px) clamp(26px,6vw,72px);background:var(--black);color:#fff;overflow:hidden}
+.feature::before{content:"“";position:absolute;top:-.02em;left:.14em;font-family:'Instrument Serif',Georgia,serif;font-size:clamp(180px,24vw,300px);line-height:1;color:var(--orange);opacity:.9;pointer-events:none}
+.feature p{position:relative;padding-top:clamp(40px,5vw,64px);font-size:clamp(28px,4.4vw,54px);font-weight:600;letter-spacing:-.04em;line-height:1.12;max-width:900px}
+.feature mark{background:linear-gradient(transparent 58%,rgba(255,140,26,.62) 58%);color:#fff;font-weight:800}
+.feature small,.q small{display:block;margin-top:24px;font-size:14px;font-weight:600}
+.feature small i,.q small i{font-style:normal;font-weight:500;margin-left:8px}
+.feature small i{color:var(--dim)}
+.q2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.q{border-radius:26px;padding:clamp(28px,4vw,44px);background:#fff;border:1px solid var(--line)}
+.q p{font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.03em;line-height:1.28;color:var(--ink)}
+.q small{color:var(--ink)}
+.q small i{color:var(--muted)}
+.foot{margin-top:20px;font-size:14.5px;color:var(--muted)}
+
+/* advisor */
+.advisor{display:grid;grid-template-columns:340px 1fr;gap:clamp(28px,5vw,68px);align-items:center}
+.advisor img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;display:block;background:var(--paper-2)}
+.advisor .lead{font-size:clamp(19px,2vw,22px)}
+.stats3{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:18px;margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+.stats3 b{display:block;font-size:clamp(40px,5vw,62px);font-weight:700;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+.stats3 span{display:block;margin-top:8px;font-size:15px;line-height:1.35;color:var(--muted)}
+.pull{margin-top:32px;padding-left:20px;border-left:3px solid var(--orange)}
+.pull p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,2.9vw,32px);line-height:1.22;color:var(--ink)}
+.pull small{display:block;margin-top:10px;font-size:13.5px;font-weight:600;color:var(--muted)}
+
+/* ticket */
+.seat-sec{position:relative;overflow:hidden}
+.seat-sec::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 460px at 50% 0%,rgba(10,87,255,.34),transparent 70%),radial-gradient(520px 360px at 90% 100%,rgba(255,140,26,.18),transparent 70%);pointer-events:none}
+.seat-sec .wrap{position:relative}
+.ticket{position:relative;display:grid;grid-template-columns:330px 1fr;max-width:940px;margin:46px auto 0;text-align:left;border-radius:30px;background:#fff;color:var(--ink-2);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:330px;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:var(--black);z-index:2}
+.ticket::before{top:-17px}
+.ticket::after{bottom:-17px}
+.stub{position:relative;border-radius:30px 0 0 30px;padding:34px 30px;background:linear-gradient(155deg,#2a6dff 0%,#0a57ff 45%,#0739a3 100%);color:#fff;display:flex;flex-direction:column;gap:22px;overflow:hidden}
+.stub::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,140,26,.55),transparent 70%)}
+.admit{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.stub .big{font-size:clamp(40px,4.4vw,52px);font-weight:800;letter-spacing:-.055em;line-height:.92}
+.stub .big small{display:block;margin-top:10px;font-size:17px;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.85)}
+.stub dl{position:relative;z-index:1;display:grid;gap:14px;margin-top:auto;padding-top:20px;border-top:1px dashed rgba(255,255,255,.4)}
+.stub dt{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.stub dd{margin-top:3px;font-size:18px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.stub dd.ph{color:rgba(255,255,255,.55);font-weight:500}
+.count{position:relative;z-index:1;display:flex;align-items:baseline;gap:10px}
+.count b{font-size:40px;font-weight:800;letter-spacing:-.05em;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.count span{font-size:14.5px;font-weight:600;color:rgba(255,255,255,.8)}
+.tk-body{position:relative;padding:clamp(28px,4vw,44px);border-left:2px dashed #cfd5df}
+.tk-body h3{font-size:clamp(25px,2.8vw,31px);font-weight:700;letter-spacing:-.04em;line-height:1.1;color:var(--ink)}
+.tk-body .hint{margin-top:8px;font-size:16.5px;line-height:1.5;color:var(--body)}
+.join{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.join label{grid-column:1/-1;font-size:14.5px;font-weight:600;color:var(--ink);margin-top:6px}
+.join input,.join textarea{font-family:inherit;font-size:16.5px;padding:15px 18px;border-radius:14px;border:1px solid #cfd5df;background:#fff;color:var(--ink);width:100%;min-width:0}
+.join textarea{grid-column:1/-1;min-height:84px;resize:vertical}
+.join input:focus,.join textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.join input[aria-invalid=true]{border-color:#e5484d}
+.join .btn,.join .err,.join .ok{grid-column:1/-1}
+.join .btn{margin-top:8px}
+.err{font-size:14.5px;font-weight:600;color:#c4320a}
+.ok{font-size:16.5px;font-weight:600;color:var(--blue)}
+.err[hidden],.ok[hidden]{display:none}
+.stamp{position:absolute;top:24px;right:18px;z-index:3;padding:6px 11px;font-size:14px!important;border:3px solid var(--orange);border-radius:12px;color:var(--orange);font-size:17px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-12deg) scale(1.8);opacity:0;transition:transform .35s cubic-bezier(.2,1.6,.4,1),opacity .2s;pointer-events:none;background:#fff}
+.ticket.saved .stamp{opacity:1;transform:rotate(-12deg) scale(1)}
+.next{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;margin-top:42px;font-size:16px;color:var(--dim)}
+.next b{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:10px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:14px;font-weight:700}
+
+/* cohort */
+.gets{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:40px}
+.get{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start}
+.get i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;font-weight:800;font-size:15px}
+.get p{font-size:clamp(18px,1.9vw,20.5px);line-height:1.5;color:var(--body)}
+.get p b{color:var(--ink);font-weight:700}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.wk{border-radius:20px;padding:22px;background:#fff;border:1px solid var(--line)}
+.wk small{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.wk h3{margin-top:8px;font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:-.04em;color:var(--ink)}
+.wk p{margin-top:8px;font-size:16.5px;line-height:1.4;color:var(--body);text-wrap:balance}
+.wk:first-child{background:var(--ink);border-color:var(--ink)}
+.wk:first-child small{color:rgba(255,255,255,.6)}
+.wk:first-child h3{color:#fff}
+.wk:first-child p{color:var(--dim)}
+.cfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px;padding-top:28px;border-top:1px solid #dcdfe6}
+.cfacts b{display:block;font-size:clamp(38px,5vw,60px);font-weight:700;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+.cfacts span{display:block;margin-top:8px;font-size:15px;line-height:1.35;color:var(--muted)}
+.cnext{margin-top:30px;font-size:clamp(19px,2.1vw,22px);font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.cnext i{font-style:normal;font-weight:500;color:var(--muted)}
+
+/* faq */
+.faq{margin:34px auto 0;display:grid;gap:10px;max-width:780px;text-align:left}
+.faq details{border:1px solid var(--line);border-radius:16px;background:#fff;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 28px 20px 0;position:relative;font-size:18px;font-weight:600;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:16px;font-size:24px;font-weight:400;color:var(--blue)}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 0 20px;font-size:17px;line-height:1.6;color:var(--body)}
+footer{padding:34px 0 46px;background:var(--black);border-top:1px solid rgba(255,255,255,.08);font-size:14px;color:rgba(255,255,255,.5);text-align:center}
+footer a{color:rgba(255,255,255,.7)}
+
 @media(max-width:860px){
-  .g3,.g4,.split{grid-template-columns:1fr}
-  .row{grid-template-columns:1fr 40px}.row .track{grid-column:1/-1;order:3}
+  .outs,.q2,.gets{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .pp,.research{grid-template-columns:1fr}
+  .weeks,.cfacts{grid-template-columns:1fr 1fr}
+  .stats3{grid-template-columns:1fr;gap:14px}
+  .advisor{grid-template-columns:1fr}
+  .advisor img{max-width:240px}
+  .row{grid-template-columns:70px 1fr}
+  .row .who{display:none}
+  .ticket{grid-template-columns:1fr}
+  .ticket::before,.ticket::after{display:none}
+  .stub{border-radius:30px 30px 0 0}
+  .tk-body{border-left:0;border-top:2px dashed #cfd5df}
+  .join{grid-template-columns:1fr}
 }
-@media(max-width:600px){
-  .start{grid-template-columns:1fr}
-  .navrow .btn{flex:1}
-  .navrow.end .btn{flex:1 1 100%;white-space:nowrap}
-  .step{min-height:0}
+@media(max-width:540px){
+  .cards{grid-template-columns:1fr}
+  .cards button{min-height:0}
 }
+
+/* v5: less template, more editorial */
+.hero::before,.seat-sec::before{display:none}
+.hero{border-bottom:1px solid rgba(255,255,255,.08)}
+.txt{font-size:17px;font-weight:600;color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:6px;padding:8px 6px}
+.txt:hover{text-decoration-color:var(--orange)}
+.outs{list-style:none;counter-reset:o;display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:44px;border-top:2px solid var(--ink)}
+.outs li{counter-increment:o;display:grid;grid-template-columns:52px 1fr;padding:28px 0 30px;border-bottom:1px solid #dcdfe6}
+.outs li::before{content:counter(o);grid-row:span 2;font-size:clamp(27px,3.2vw,38px);font-weight:700;letter-spacing:-.04em;line-height:1.05;color:var(--blue)}
+.outs h3{font-size:clamp(27px,3.2vw,38px);font-weight:700;letter-spacing:-.045em;line-height:1.05;color:var(--ink)}
+.outs p{margin-top:10px;font-size:clamp(18px,1.9vw,20.5px);line-height:1.5;color:var(--body)}
+.cards button{border-radius:14px}
+.answer .box{border-radius:14px}
+.pp{gap:40px}
+.p3{background:none;border:0;border-top:1px solid var(--edge);border-radius:0;padding:26px 0 0}
+.research{gap:40px}
+.rs{background:none;border:0;border-top:1px solid var(--edge);border-radius:0;padding:24px 0 0}
+.feature{border-radius:18px}
+.q{border-radius:18px}
+.gets{gap:0 48px}
+.get{grid-template-columns:1fr;padding:18px 0;border-top:1px solid #dcdfe6}
+.get i{display:none}
+.wk,.wk:first-child{background:none;border:0;border-top:3px solid #cfd5df;border-radius:0;padding:18px 0 0}
+.wk:first-child{border-top-color:var(--orange)}
+.wk:first-child small{color:var(--muted)}
+.wk:first-child h3{color:var(--ink)}
+.wk:first-child p{color:var(--body)}
+@media(max-width:860px){
+  .outs,.gets{grid-template-columns:1fr}
+  .pp,.research{gap:28px}
+}
+
+/* v6: real-feeling photos + interaction */
+.btn{transition:background .2s,transform .2s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -8px rgba(255,140,26,.55)}
+.btn:active{transform:translateY(0)}
+.btn.ghost:hover,.btn.line:hover{box-shadow:none}
+.btn:focus-visible,.txt:focus-visible{outline:2px solid var(--blue-hi);outline-offset:3px}
+
+/* hero banner */
+.hero{min-height:min(84vh,780px);display:flex;align-items:center}
+.hero .wrap{width:100%;z-index:1}
+.hero h1{max-width:660px;font-size:clamp(44px,6.2vw,86px)}
+.hero .lead{max-width:540px}
+.hero-media{position:absolute;inset:0;overflow:hidden;z-index:0;background:var(--black)}
+.hero-media img{position:absolute;top:-2%;left:-2%;width:104%;height:104%;object-fit:cover;object-position:55% 0%;transform:translate3d(var(--px,0px),var(--py,0px),0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1);animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+@keyframes kb{from{scale:1.1;opacity:0}12%{opacity:1}to{scale:1}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07080b 0%,rgba(7,8,11,.88) 30%,rgba(7,8,11,.35) 50%,rgba(7,8,11,0) 66%),linear-gradient(0deg,#07080b 0%,rgba(7,8,11,0) 30%)}
+.hero-spot{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(440px 340px at var(--mx,70%) var(--my,40%),rgba(255,140,26,.14),transparent 70%);opacity:0;transition:opacity .5s}
+.hero:hover .hero-spot{opacity:1}
+.proofline{border-top-color:rgba(255,255,255,.16)}
+
+/* the call */
+.call{margin-top:40px;border-radius:22px;background:#0d0f14;border:1px solid #1f2430;padding:12px;box-shadow:0 40px 90px -30px rgba(10,30,80,.45)}
+.call-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:4px 6px 12px;font-size:13.5px;font-weight:600;color:rgba(255,255,255,.72);font-variant-numeric:tabular-nums}
+.live{display:inline-flex;align-items:center;gap:9px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#2fd07a;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,208,122,.6)}70%{box-shadow:0 0 0 9px rgba(47,208,122,0)}100%{box-shadow:0 0 0 0 rgba(47,208,122,0)}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;aspect-ratio:16/10;border-radius:13px;overflow:hidden;background:#1a1d24;transition:transform .4s cubic-bezier(.2,.7,.2,1),filter .45s,box-shadow .4s}
+.tile::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px transparent;transition:box-shadow .3s;pointer-events:none}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile:hover{transform:translateY(-3px);box-shadow:0 18px 38px -10px rgba(0,0,0,.7);filter:none!important;z-index:1}
+.tile:hover img{transform:scale(1.06)}
+.tile:hover::after{box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.tile.speak::after{box-shadow:inset 0 0 0 3px var(--blue-hi)}
+.tiles.focus .tile:not(.speak){filter:saturate(.55) brightness(.62)}
+.nm{position:absolute;left:8px;bottom:8px;display:inline-flex;align-items:center;gap:7px;max-width:calc(100% - 16px);padding:5px 10px;border-radius:9px;background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm svg{flex:none;opacity:.8}
+.eq{display:none;align-items:flex-end;gap:2px;height:12px;flex:none}
+.eq i{width:3px;height:3px;border-radius:2px;background:var(--blue-hi);animation:eq .9s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}
+@keyframes eq{0%,100%{height:3px}50%{height:12px}}
+.tile.speak .eq{display:inline-flex}
+.tile.speak .nm svg{display:none}
+.tag{position:absolute;top:8px;right:8px;padding:4px 10px;border-radius:999px;background:var(--orange);color:#111;font-size:12px;font-weight:700;opacity:0;transform:translateY(-6px) scale(.9);transition:opacity .3s,transform .35s cubic-bezier(.2,1.5,.4,1)}
+.tag:not(:empty){opacity:1;transform:none}
+.call-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 6px 4px;color:#fff}
+.call-cap{font-size:clamp(15px,1.6vw,17px);font-weight:600;letter-spacing:-.01em;min-height:1.4em}
+.call-cap b{display:inline-block;margin-right:10px;padding:2px 9px;border-radius:999px;background:rgba(255,140,26,.16);color:var(--orange);font-size:.86em;font-variant-numeric:tabular-nums}
+.ctrls{display:flex;gap:8px;flex:none}
+.ctrls i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#232733;color:rgba(255,255,255,.8)}
+.ctrls i.end{width:52px;border-radius:999px;background:#e5484d;color:#fff}
+.call-note{margin-top:12px;font-size:13.5px;color:var(--muted)}
+.bar i{cursor:pointer;transition:filter .2s,box-shadow .2s}
+.bar i:hover{filter:brightness(1.15)}
+.bar i.on{box-shadow:inset 0 0 0 3px rgba(255,255,255,.9)}
+.row{cursor:pointer;margin:0 -14px;padding:18px 14px;border-radius:12px;border-bottom-color:transparent;box-shadow:0 1px 0 #dcdfe6;transition:background .25s,box-shadow .25s}
+.row h3{transition:color .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.row:hover{background:var(--paper-2)}
+.row:hover h3{transform:translateX(4px)}
+.row.on{background:var(--paper-2);box-shadow:inset 3px 0 0 var(--blue)}
+.row.m.on{box-shadow:inset 3px 0 0 var(--orange)}
+.row.on h3{color:var(--blue)}
+.row.m.on h3{color:#c25e00}
+.row:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* advisor photo deck */
+.advisor{grid-template-columns:400px 1fr}
+.deck{position:relative}
+.deck-frame{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--paper-2);box-shadow:0 36px 70px -28px rgba(10,20,50,.45)}
+.advisor .deck img{aspect-ratio:auto;border-radius:0;max-width:none}
+.deck-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.deck-frame img.on{opacity:1;transform:scale(1)}
+.deck-frame:hover img.on{transform:scale(1.035)}
+.deck-tick{position:absolute;left:0;bottom:0;z-index:2;height:3px;width:0;background:var(--orange)}
+.deck-tick.run{animation:tick 4.5s linear forwards}
+.deck:hover .deck-tick{animation-play-state:paused}
+@keyframes tick{to{width:100%}}
+.deck-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.deck-thumbs button{aspect-ratio:1;border-radius:12px;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--paper-2);opacity:.5;outline:2px solid transparent;outline-offset:3px;transition:opacity .25s,outline-color .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.deck-thumbs button:hover{opacity:1;transform:translateY(-3px)}
+.deck-thumbs button[aria-pressed=true]{opacity:1;outline-color:var(--blue)}
+.deck-thumbs button:focus-visible{outline-color:var(--blue)}
+.deck-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+
+@media(max-width:860px){
+  .hero{display:block;min-height:0;padding-top:0}
+  .hero-media{position:relative;inset:auto;height:clamp(250px,64vw,460px);margin-bottom:-36px}
+  .hero-media img{object-position:80% 28%}
+  .hero-media::after{background:linear-gradient(0deg,#07080b 0%,rgba(7,8,11,0) 55%)}
+  .hero-spot{display:none}
+  .advisor{grid-template-columns:1fr}
+  .deck{max-width:380px}
+}
+@media(max-width:640px){
+  .tiles{grid-template-columns:1fr 1fr}
+  .nm{font-size:11.5px;padding:4px 8px}
+  .call-bar{flex-direction:column;align-items:flex-start}
+  .ctrls{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero-media img{opacity:1}
+}
+
+/* v6.1: hero type, proof line, outcome cards, quote, single portrait */
+.hero h1{max-width:none;font-size:clamp(38px,6vw,84px);line-height:.98}
+.hero .lead{max-width:760px;font-size:clamp(20px,2.2vw,28px);line-height:1.4;margin-top:24px}
+.br-d{display:none}
+@media(min-width:900px){.br-d{display:inline}}
+.when{margin-top:30px;font-size:18px}
+.when b{font-weight:700}
+.hero .navrow{margin-top:34px}
+.proofline{gap:12px 44px;padding-top:28px;font-size:clamp(18px,1.9vw,21px)}
+.proofline b{font-weight:700;margin-right:8px;font-size:1.25em;letter-spacing:-.02em}
+.outs{counter-reset:o;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px;border-top:0}
+.outs li{position:relative;display:block;padding:clamp(28px,3.4vw,40px);padding-right:clamp(90px,9vw,120px);border:1px solid var(--line);border-radius:22px;background:var(--paper-2);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.outs li::before{content:counter(o,decimal-leading-zero);position:absolute;top:clamp(18px,2.4vw,26px);right:clamp(22px,2.8vw,32px);font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(54px,6vw,76px);letter-spacing:-.02em;line-height:1;color:var(--blue);opacity:.9}
+.outs li:hover{transform:translateY(-3px);border-color:#cfd5df;box-shadow:0 24px 44px -26px rgba(10,30,80,.4)}
+.outs h3{font-size:clamp(26px,3vw,36px)}
+.outs p{margin-top:12px;max-width:360px}
+.outs li:last-child{background:var(--blue);border-color:var(--blue)}
+.outs li:last-child::before{color:#fff;opacity:.85}
+.outs li:last-child h3{color:#fff}
+.outs li:last-child p{color:rgba(255,255,255,.86)}
+.gq{margin-top:48px;padding-top:30px;border-top:1px solid rgba(255,255,255,.3);max-width:none}
+.gq blockquote{text-wrap:initial;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(26px,3.9vw,52px);line-height:1.12;letter-spacing:-.015em;color:#fff}
+@media(max-width:640px){.gq blockquote br{display:none}.gq blockquote{text-wrap:balance}}
+.gq figcaption{margin-top:14px;font-size:15px;font-weight:600;color:rgba(255,255,255,.75)}
+.advisor{grid-template-columns:380px 1fr}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--paper-2);box-shadow:0 36px 70px -28px rgba(10,20,50,.4)}
+.advisor .portrait img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;max-width:none;border-radius:0;object-fit:cover;object-position:58% 22%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.portrait:hover img{transform:scale(1.03)}
+@media(max-width:860px){
+  .outs{grid-template-columns:1fr}
+  .advisor{grid-template-columns:1fr}
+  .portrait{max-width:380px}
+}
+@media(max-width:640px){
+  .when i{display:block;margin:6px 0 0}
+}
+/* v7: recap line, results, thesis */
+.recap{margin:18px 0 0;padding:16px 20px;border-radius:16px;background:var(--paper-2,#f2f3f5);font-size:17px;line-height:1.45}
+.recap b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue,#0a57ff);margin-bottom:4px}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0 8px}
+.res{padding:22px 22px 24px;border-radius:22px;background:#fff;border:1px solid rgba(7,8,11,.08)}
+.res small{display:block;font-size:13px;color:#5b606b;margin-bottom:10px}
+.res p{margin:0;font-size:16.5px;line-height:1.45}
+.res p b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(30px,3.2vw,40px);line-height:1.05;color:#0a57ff;margin-bottom:8px}
+.thesis{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:6px 0 18px}
+.thesis em{color:#0a57ff}
+.reshead{margin:44px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#5b606b}
+.research{grid-template-columns:repeat(2,1fr);max-width:820px}
+@media(max-width:820px){.results{grid-template-columns:1fr}}
+@media(max-width:900px){.research{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="/assets/site-nav.css?v=20261110c"><link rel="stylesheet" href="/assets/site-footer.css?v=20261110c">
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1487644593459031');fbq('track','PageView');</script>
-<style id="bc-balance">/* balanced lines: headlines, subheads, leads and short card text wrap to equal-width lines, never 1-2 words alone */h1,h2,h3,h4,.lead,.small,.foot,.card p{text-wrap:balance}</style>
 </head>
 <body>
-<script src="/assets/site-nav.js?v=20261110c"></script>
 
-<main>
-<div class="prog" id="prog" hidden><div class="wrap"><div class="prog-in"><span class="prog-t" id="progT">Step 1 of 7</span><span class="prog-bar"><span class="prog-fill" id="progFill"></span></span></div></div></div>
-
-<!-- start -->
-<section class="step hero" data-step="start"><div class="glow"></div><div class="wrap center">
-  <div class="label a">A free BizColab workshop</div>
-  <h1 class="a" style="--i:1">Map Your Business<br><em>in 3 Minutes.</em></h1>
-  <p class="lead a" style="--i:2">Score your business on three questions and see where your one move is.</p>
-  <form class="start a" style="--i:3" id="startForm" novalidate>
-    <input id="fName" name="n" placeholder="Your name" autocomplete="name" aria-label="Your name" required>
-    <input id="fEmail" name="e" type="email" placeholder="you@company.com" autocomplete="email" aria-label="Your email" required>
-    <div class="err" id="startErr" hidden>Please add your name and a valid email.</div>
-    <button class="btn" type="submit">Start the workshop &rarr;</button>
-  </form>
-  <p class="small a" style="--i:4">Free. About three minutes. Three questions.</p>
-</div></section>
-
-<!-- 1 -->
-<section class="step" data-step="1"><div class="wrap">
-  <div class="label a">Why founders get stuck</div>
-  <h2 class="a" style="--i:1">You already know what the problem is.</h2>
-  <p class="lead a" style="--i:2">More information will not fix it. These three things will.</p>
-  <div class="g3">
-    <div class="card a" style="--i:3"><span class="k">1</span><h3>Time to work on it</h3><p>Running the business and building the business are two different jobs.</p></div>
-    <div class="card a" style="--i:4"><span class="k">2</span><h3>People who push back</h3><p>Your team and your family are too close to tell you the hard part.</p></div>
-    <div class="card a" style="--i:5"><span class="k">3</span><h3>A short deadline</h3><p>Open-ended goals stay open. Four weeks gets things moving.</p></div>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://bizcolab.com/">Biz<span>Colab</span></a>
+    <div>
+      <a class="btn sm" href="#seat">Save my seat</a>
+    </div>
   </div>
-  <p class="lead a" style="--i:6">Next, you score your business on three questions. Give each one a number from 1 to 5, and be honest.</p>
-  <div class="navrow a" style="--i:7"><button class="btn" data-go="next">Start scoring &rarr;</button></div>
-</div></section>
+</header>
 
-<!-- 2 -->
-<section class="step" data-step="2"><div class="wrap split">
-  <div>
-    <div class="label a">Question 1 of 3 · How you show up</div>
-    <h2 class="a" style="--i:1">Can a buyer find you?</h2>
-    <ul class="checks">
-      <li class="a" style="--i:2">You show up in search for what you do in your city</li>
-      <li class="a" style="--i:3">Your Google profile is complete and has recent reviews</li>
-      <li class="a" style="--i:4">Your LinkedIn and social profiles are current</li>
-      <li class="a" style="--i:5">ChatGPT, Perplexity and Claude name you when asked who is best</li>
-    </ul>
-    <div class="navrow a" style="--i:6"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next" data-need="0" disabled>Next &rarr;</button><span class="hint" data-hint="0">Pick a score to continue</span></div>
+<!-- HERO -->
+<section class="hero dark">
+  <div class="hero-media" aria-hidden="true"><img src="img/stage.jpg" alt="" width="2400" height="1029" fetchpriority="high"></div>
+  <div class="hero-spot" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="label hero-label">Free monthly workshop for&nbsp;founders</p>
+    <h1><span class="nw">Could 30 minutes</span> <span class="nw">change <em>your&nbsp;2027?</em></span></h1>
+    <p class="lead">See how the BizColab cohort&nbsp;works.<br class="br-d"> Find the part of your business that needs work&nbsp;first.</p>
+    <p class="when"><b>Next: Monday, December&nbsp;21</b><!-- MONTHLY 2 --><i>5:30&nbsp;PM PT&nbsp;· 8:30&nbsp;PM ET&nbsp;· Free on Google&nbsp;Meet</i></p>
+    <div class="navrow">
+      <a class="btn" href="#seat">Save my free seat</a>
+      <a class="txt" href="#agenda">What happens in the 30&nbsp;minutes&nbsp;↓</a>
+    </div>
+    <div class="proofline">
+      <span><b>4.9</b>on Google, 8 reviews</span>
+      <span><b>6</b>owners in every&nbsp;cohort</span>
+    </div>
   </div>
-  <div class="score a" style="--i:3" data-q="0"></div>
-</div></section>
+</section>
 
-<!-- 3 -->
-<section class="step" data-step="3"><div class="wrap split">
-  <div>
-    <div class="label a">Question 2 of 3 · Brand and communication</div>
-    <h2 class="a" style="--i:1">Does it all say the same thing?</h2>
-    <ul class="checks">
-      <li class="a" style="--i:2">A stranger can tell what you do and who it is for in 15 seconds</li>
-      <li class="a" style="--i:3">Your logo, type, color and voice match everywhere</li>
-      <li class="a" style="--i:4">Your website, profiles and emails tell the same story</li>
-    </ul>
-    <div class="navrow a" style="--i:5"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next" data-need="1" disabled>Next &rarr;</button><span class="hint" data-hint="1">Pick a score to continue</span></div>
+<!-- WHAT YOU GET -->
+<section id="get">
+  <div class="wrap">
+    <h2>Four things you can’t get from a&nbsp;book.</h2>
+    <p class="lead">What the four-week cohort gives you. The workshop shows you&nbsp;how.</p>
+    <ol class="outs">
+      <li><h3>Your one move</h3><p>The one thing that makes the next five easier, tested by the&nbsp;group.</p></li>
+      <li><h3>Your blind spot,&nbsp;named</h3><p>Other owners spot in minutes what you’ve missed for&nbsp;months.</p></li>
+      <li><h3>Your strengths, said&nbsp;straight</h3><p>From owners with no reason to flatter&nbsp;you.</p></li>
+      <li><h3>A partner and a&nbsp;deadline</h3><p>One owner who heard you commit. Seven days to do&nbsp;it.</p></li>
+    </ol>
   </div>
-  <div class="score a" style="--i:3" data-q="1"></div>
-</div></section>
+</section>
 
-<!-- 4 -->
-<section class="step" data-step="4"><div class="wrap split">
-  <div>
-    <div class="label a">Question 3 of 3 · Marketing and sales</div>
-    <h2 class="a" style="--i:1">Is the engine built to grow?</h2>
-    <ul class="checks">
-      <li class="a" style="--i:2">Your offer, your price and who it is for are clear</li>
-      <li class="a" style="--i:3">You know where your leads come from</li>
-      <li class="a" style="--i:4">You know what happens after a lead lands</li>
-    </ul>
-    <div class="navrow a" style="--i:5"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next" data-need="2" disabled>See my result &rarr;</button><span class="hint" data-hint="2">Pick a score to continue</span></div>
+<!-- STATEMENT -->
+<div class="band">
+  <div class="wrap">
+    <p class="say">You can’t get better at something without <em>feedback and&nbsp;pushback.</em></p>
+    <p class="sub">A book won’t push back. Five owners&nbsp;will.</p>
+    <figure class="gq"><blockquote>“We all need people who will give us&nbsp;feedback.<br> That’s how we&nbsp;improve.”</blockquote><figcaption>Bill Gates, TED Talks Education,&nbsp;2013</figcaption></figure>
   </div>
-  <div class="score a" style="--i:3" data-q="2"></div>
-</div></section>
+</div>
 
-<!-- 5 result -->
-<section class="step" data-step="5" data-result="1"><div class="wrap">
-  <div class="label a">Your result</div>
-  <h2 class="a" style="--i:1" id="resH">Your lowest score is where your one move is.</h2>
-  <div class="rows a" style="--i:2" id="rows"></div>
-  <div class="move a" style="--i:3">
-    <div class="t">Your one move this week</div>
-    <h3 id="moveH"></h3>
-    <p id="moveP"></p>
+<!-- STUCK -->
+<section id="stuck" class="light">
+  <div class="wrap">
+    <p class="label">Are you stuck?</p>
+    <h2>Pick the one that sounds like&nbsp;you.</h2>
+    <p class="lead">Tap one. It goes on your&nbsp;ticket.</p>
+    <div class="cards" id="cards" role="group" aria-label="Where are you stuck?">
+      <button type="button" aria-pressed="false" data-k="busy"><b>Busy, but flat</b><span>Busy every week, but revenue isn’t&nbsp;moving.</span></button>
+      <button type="button" aria-pressed="false" data-k="solo"><b>Doing it all</b><span>Sales, delivery and admin all run through&nbsp;me.</span></button>
+      <button type="button" aria-pressed="false" data-k="idea"><b>Idea on the shelf</b><span>I have an offer I still haven’t launched.</span></button>
+      <button type="button" aria-pressed="false" data-k="leads"><b>Where’s the next client?</b><span>Not sure where my next ten clients come&nbsp;from.</span></button>
+      <button type="button" aria-pressed="false" data-k="price"><b>Undercharging</b><span>I think I charge less than the work is&nbsp;worth.</span></button>
+      <button type="button" aria-pressed="false" data-k="what"><b>No clear next step</b><span>Plenty to do, but not sure what to work on&nbsp;next.</span></button>
+    </div>
+    <div class="answer" id="answer" aria-live="polite"></div>
   </div>
-  <div class="navrow a" style="--i:4"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next">See what members did &rarr;</button></div>
-</div></section>
+</section>
 
-<!-- 6 proof -->
-<section class="step" data-step="6"><div class="wrap">
-  <div class="label a">What members got in four weeks</div>
-  <h2 class="a" style="--i:1">Real business. Meaningful impact.</h2>
-  <div class="ticker a" style="--i:2"><div class="ticker-in" id="ticker">
-    <span>“I left with Chapter One of my memoir launched.”<b>Debra M.</b></span>
-    <span>“Break out of the bubble you’re in!”<b>Sudeep D.</b></span>
-    <span>“One of the most useful things I’ve done for my business.”<b>Svetlana</b></span>
-    <span>“The accountability is real.”<b>Debra M.</b></span>
-    <span>“Four weeks is almost too short, you’ll want to stay with the group.”<b>Alex N.</b></span>
-    <span>“A sounding board and an accountability group in one.”<b>Sudeep D.</b></span>
-  </div></div>
-  <div class="g3">
-    <div class="card q a" style="--i:3"><p>“Three weeks in, I had a clearer positioning and three qualified leads.”</p><small>Renee M.<i>Brand strategist</i></small></div>
-    <div class="card q a" style="--i:4"><p>“Four weeks in, I’ve stopped spending on paid ads and I’m building a referral engine.”</p><small>Alex N.<i>Attorney</i></small></div>
-    <div class="card q a" style="--i:5"><p>“Within four weeks I landed a paid consulting engagement.”</p><small>Sudeep D.<i>Founder</i></small></div>
+<!-- WHY A GROUP -->
+<section class="dark">
+  <div class="wrap">
+    <h2>You can’t see your own blind spots. A group&nbsp;can.</h2>
+    <p class="lead">Alone, you find out months later. In a group, you find out in minutes. That’s what&nbsp;accelerates&nbsp;you.</p>
+    <div class="pp">
+      <div class="p3"><small>Feedback</small><h3>Hear how it&nbsp;lands</h3><p>You learn by trying it on real people and hearing what they&nbsp;think.</p></div>
+      <div class="p3"><small>Pushback</small><h3>Test it before it costs&nbsp;you</h3><p>If your plan survives five owners’ questions, it’s&nbsp;ready.</p></div>
+      <div class="p3"><small>Challenge</small><h3>Grow where it’s uncomfortable</h3><p>Your weak spots and your strengths both show up. Both are&nbsp;useful.</p></div>
+    </div>
+    <p class="rhead">What the research&nbsp;says</p>
+    <div class="research" id="research">
+      <div class="rs"><b>8.1%</b><p>more revenue for owners who met monthly in small peer&nbsp;groups</p><cite>Cai &amp; Szeidl, Quarterly Journal of Economics, 2018. Randomized trial, about 2,800 young firms in&nbsp;China.</cite></div>
+      <div class="rs"><b>3+</b><p>people working together out&#8209;solved the best person working&nbsp;alone</p><cite>Laughlin et al., Journal of Personality and Social Psychology, 2006. Lab problem-solving task, 760&nbsp;students.</cite></div>
+    </div>
+    
   </div>
-  <p class="foot a" style="--i:6">Shortened from BizColab’s Google reviews. 5.0 average.</p>
-  <div class="navrow a" style="--i:7"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next">How a cohort works &rarr;</button></div>
-</div></section>
+</section>
 
-<!-- 7 cohort -->
-<section class="step" data-step="7"><div class="wrap">
-  <div class="label a">Inside a cohort</div>
-  <h2 class="a" style="--i:1">Four weeks. <em>Four moves.</em></h2>
-  <p class="lead a" style="--i:2">Six founders and one facilitator work on one problem each, 90 minutes a week on Google Meet.</p>
-  <div class="g4">
-    <div class="card a" style="--i:3"><span class="k">Week 1</span><h3>Map</h3><p>Share your business in 10 minutes. The group finds your one highest-leverage move.</p></div>
-    <div class="card a" style="--i:4"><span class="k">Week 2</span><h3>Match</h3><p>Pair up with members whose skills fill your gaps. Help each other ship.</p></div>
-    <div class="card a" style="--i:5"><span class="k">Week 3</span><h3>Move</h3><p>Execution week. Everyone ships the move they committed to in Week 1.</p></div>
-    <div class="card a" style="--i:6"><span class="k">Week 4</span><h3>Measure</h3><p>Review what worked and what comes next. The relationships stay.</p></div>
+<!-- AGENDA -->
+<section id="agenda">
+  <div class="wrap">
+    <p class="label">The 30 minutes</p>
+    <h2>Michael talks. You ask in the&nbsp;chat.</h2>
+    <div class="call" id="call">
+      <div class="call-top"><span class="live">Live monthly workshop</span><span id="callClock">Minutes&nbsp;0–3</span></div>
+      <div class="tiles" id="tiles">
+        <div class="tile"><img src="img/z-michael.jpg" alt="Michael on the call, waving hello" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Michael&nbsp;· host</span></div>
+        <div class="tile"><img src="img/z1.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Podcast host</span></div>
+        <div class="tile"><img src="img/z2.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Physical therapist</span></div>
+        <div class="tile"><img src="img/z3.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Career design founder</span></div>
+        <div class="tile"><img src="img/z4.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Fiddle school founder</span></div>
+        <div class="tile"><img src="img/z5.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Wellness practice founder</span></div>
+      </div>
+      <div class="call-bar">
+        <p class="call-cap" id="callCap" aria-live="polite"><b>3 min</b>What you said you’re stuck&nbsp;on</p>
+        <div class="ctrls" aria-hidden="true">
+          <i><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></i>
+          <i><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M15 8v8H5V8h10m1-2H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4V7a1 1 0 0 0-1-1z"/></svg></i>
+          <i class="end"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.87 1.12-2.66 1.85a1 1 0 0 1-1.41-.01L.29 13.08a1 1 0 0 1 0-1.41C3.34 8.78 7.46 7 12 7s8.66 1.78 11.71 4.67a1 1 0 0 1 0 1.41l-2.48 2.48a1 1 0 0 1-1.41.01 11.3 11.3 0 0 0-2.67-1.85 1 1 0 0 1-.56-.9v-3.1A15 15 0 0 0 12 9z"/></svg></i>
+        </div>
+      </div>
+    </div>
+    <p class="call-note">Hover or tap a step to see what happens. Job titles are from a real cohort. Apart from Michael, the faces are AI-generated stand-ins, not the&nbsp;members.</p>
+    <div class="bar" id="bar" role="img" aria-label="The 30 minutes: Michael presents for 15 minutes, you do the business check for 7, Michael answers chat questions for 6, then a 2-minute invite to the next cohort">
+      <i class="me" style="flex:3">3</i>
+      <i class="me" style="flex:5">5</i>
+      <i class="me" style="flex:7">7</i>
+      <i class="you" style="flex:7">7</i>
+      <i class="you2" style="flex:6">6</i>
+      <i class="me" style="flex:2">2</i>
+    </div>
+    <div class="rows" id="rows">
+      <div class="row m" tabindex="0" role="button"><span class="t">3 min</span><h3>What you said you’re stuck&nbsp;on</h3><span class="who">Michael</span></div>
+      <div class="row m" tabindex="0" role="button"><span class="t">5 min</span><h3>What we’ve learned from BizColab&nbsp;cohorts</h3><span class="who">Michael</span></div>
+      <div class="row m" tabindex="0" role="button"><span class="t">7 min</span><h3>Inside the cohort: how it works and what owners&nbsp;work&nbsp;on</h3><span class="who">Michael</span></div>
+      <div class="row" tabindex="0" role="button"><span class="t">7 min</span><h3>Your business check: score five areas, find your&nbsp;lowest</h3><span class="who">You, on your&nbsp;own</span></div>
+      <div class="row" tabindex="0" role="button"><span class="t">6 min</span><h3>Your questions: post a challenge in the chat, Michael answers&nbsp;live</h3><span class="who">You, in the&nbsp;chat</span></div>
+      <div class="row m" tabindex="0" role="button"><span class="t">2 min</span><h3>Your invite to the next&nbsp;cohort</h3><span class="who">Michael</span></div>
+    </div>
+    <p class="recap"><b>Within 24 hours</b>A one-page recap: the business check, the slides, and Michael’s answers to the chat&nbsp;questions.</p>
+    <div class="navrow"><a class="btn" href="#seat">Save my free&nbsp;seat</a></div>
   </div>
-  <div class="navrow a" style="--i:7"><button class="btn ghost" data-go="back">&larr; Back</button><button class="btn" data-go="next">My next step &rarr;</button></div>
-</div></section>
+</section>
 
-<!-- end -->
-<section class="step hero" data-step="8"><div class="glow"></div><div class="wrap center">
-  <div class="label a">Your next step</div>
-  <h2 class="a" style="--i:1" id="endH">Get a free one-page snapshot<br>of your business.</h2>
-  <p class="lead a" style="--i:2">You just scored yourself. Now get our read on the same three questions, with the one move that matters most.</p>
-  <div class="navrow end a" style="--i:3"><button class="btn" id="snapBtn">Send me my free snapshot &rarr;</button><a class="btn ghost" id="bookBtn" href="https://calendar.app.google/U7KZjhPkYHz8b4JN9" target="_blank" rel="noopener">Book a 15-minute call &rarr;</a></div>
-  <p class="small a" style="--i:4" id="endSmall">One click. We use the name and email you gave at the start.</p>
-  <button class="again a" style="--i:5" id="again">Start over</button>
-</div></section>
-</main>
+<!-- PROOF -->
+<section class="light">
+  <div class="wrap">
+    <h2>A room that pushes each&nbsp;other.</h2>
+    <div class="feature">
+      <p>It’s a small group of entrepreneurs, so there’s <mark>nowhere to hide</mark>, and <mark>the accountability is real.</mark>”</p>
+      <small>Debra M.<i>Author&nbsp;· Google&nbsp;review</i></small>
+    </div>
+    <div class="q2">
+      <div class="q"><p>“It’s <mark>a sounding board and an accountability group</mark> in&nbsp;one.”</p><small>Sudeep D.<i>Founder</i></small></div>
+      <div class="q"><p>“People don’t just network—they <mark>challenge each other</mark>, share experiences, stay accountable, and <mark>take meaningful action.</mark>”</p><small>Clark V.<i>BizColab&nbsp;member</i></small></div>
+    </div>
+    <p class="foot">From BizColab’s Google reviews of the four-week cohort. 4.9 average, 8&nbsp;reviews.</p>
+    
+  </div>
+</section>
+
+<!-- ADVISOR -->
+<section>
+  <div class="wrap advisor">
+    <figure class="portrait"><img src="img/michael-brick.jpg" alt="Michael Abraham, BizColab founder and business advisor, on a Los Angeles street" width="1067" height="1600" loading="lazy"></figure>
+    <div>
+      <h2>Michael has the questions. You have the&nbsp;answers.</h2>
+      <p class="lead">Michael&nbsp;Abraham is a business advisor and the founder of BizColab, after 20 years in marketing and&nbsp;branding.</p>
+      <p class="thesis">Walmart, Endeavor, Bloomberg: <em>none of them did it&nbsp;alone.</em></p>
+      <div class="stats3">
+        <div><b>20</b><span>years in marketing and&nbsp;branding</span></div>
+        <div><b>1,000+</b><span>clients worked&nbsp;with</span></div>
+      </div>
+      <div class="pull">
+        <p>“Michael, our facilitator, has a gift for asking the questions you’ve been&nbsp;avoiding.”</p>
+        <small>Debra M.&nbsp;· Author&nbsp;· Google&nbsp;review</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEAT -->
+<section class="dark center seat-sec" id="seat">
+  <div class="wrap">
+    <h2>Bring the thing <em>you’re stuck&nbsp;on.</em></h2>
+    <p class="lead">Michael reads every answer before the workshop and may answer yours&nbsp;live.</p>
+    <div class="ticket" id="ticket">
+      <div class="stub">
+        <span class="stamp" aria-hidden="true">Seat saved</span>
+        <p class="admit">Admit one&nbsp;· Free</p>
+        <p class="big">Mon, Dec&nbsp;21<!-- MONTHLY 3 --><small>5:30&nbsp;PM PT&nbsp;· 8:30&nbsp;PM ET&nbsp;· Google&nbsp;Meet</small></p>
+        <div class="count" id="count"><b id="days">14</b><span>days to&nbsp;go</span></div>
+        <dl>
+          <div><dt>Seat for</dt><dd id="tkName" class="ph">Your name</dd></div>
+          <div><dt>Bringing</dt><dd id="tkStuck" class="ph">Pick a card above, or type it&nbsp;in</dd></div>
+        </dl>
+      </div>
+      <div class="tk-body">
+        <h3>Thirty minutes. See how the cohort&nbsp;works.</h3>
+        <p class="hint">We’ll email you the Google Meet link right&nbsp;away.</p>
+        <form class="join" id="join" novalidate>
+          <input type="text" name="name" id="fname" placeholder="First name" autocomplete="given-name" aria-label="First name" required>
+          <input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>
+          <label for="stucktext">Where are you&nbsp;stuck?</label>
+          <textarea id="stucktext" name="stuck" placeholder="One sentence is plenty."></textarea>
+          <p class="err" id="err" hidden>Please add your name and a valid&nbsp;email.</p>
+          <button class="btn" type="submit" id="go">Save my free&nbsp;seat</button>
+          <p class="ok" id="ok" hidden>You’re in. Check your email for the Google Meet&nbsp;link.</p>
+        </form>
+      </div>
+    </div>
+    <div class="next">
+      <span><b>1</b>Save your seat</span>
+      <span><b>2</b>Get the Meet link by email</span>
+      <span><b>3</b>Show up and post your question</span>
+      <span><b>4</b>Get your recap within 24&nbsp;hours</span>
+    </div>
+  </div>
+</section>
+
+<!-- COHORT -->
+<section class="light" id="cohort">
+  <div class="wrap">
+    <p class="label">After the workshop</p>
+    <h2>Liked the 30 minutes? Keep going for four&nbsp;weeks.</h2>
+    <p class="lead">Same six owners, every Monday for four weeks, to accelerate the area your business check&nbsp;found.</p>
+    <div class="weeks">
+      <div class="wk"><small>Week 1&nbsp;· The workshop is a&nbsp;taste</small><h3>Map</h3><p>Find your one&nbsp;move.</p></div>
+      <div class="wk"><small>Week 2</small><h3>Match</h3><p>Pair with owners whose skills fill your&nbsp;gaps.</p></div>
+      <div class="wk"><small>Week 3</small><h3>Move</h3><p>Ship the move you committed&nbsp;to.</p></div>
+      <div class="wk"><small>Week 4</small><h3>Measure</h3><p>See what worked and plan what comes&nbsp;next.</p></div>
+    </div>
+    <div class="cfacts">
+      <div><b>6</b><span>owners, one facilitator</span></div>
+      <div><b>4</b><span>weeks</span></div>
+      <div><b>90</b><span>minutes a week on Google&nbsp;Meet</span></div>
+      <div><b>$249</b><span>for all four&nbsp;weeks</span></div>
+    </div>
+        <div class="navrow"><a class="btn ghost" href="https://calendar.app.google/U7KZjhPkYHz8b4JN9" target="_blank" rel="noopener">Ready now? Book a 15-minute&nbsp;call</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="center">
+  <div class="wrap">
+    <h2>The honest answers.</h2>
+    <div class="faq">
+      <details><summary>Can 30 minutes really change a&nbsp;year?</summary><p>Not by itself. It shows you where to start. The year changes when you do the&nbsp;work.</p></details>
+      <details><summary>Will you answer my&nbsp;question?</summary><p>Post it in the chat. Michael answers as many as time allows, and the rest go in the&nbsp;recap.</p></details>
+      <details><summary>Why a group instead of one-on-one advice?</summary><p>One advisor sees your business one way. A few owners see it a few ways, and they’ve been where you&nbsp;are.</p></details>
+      <details><summary>Do I have to&nbsp;talk?</summary><p>No. Michael does the talking. You type in the chat, camera on or&nbsp;off.</p></details>
+      <details><summary>Is it&nbsp;recorded?</summary><p>No. The call is transcribed so Michael can write the&nbsp;recap.</p></details>
+      <details><summary>Is this a sales&nbsp;pitch?</summary><p>It’s a free workshop, and it ends with an invite to the cohort. You leave with your business check and answers either&nbsp;way.</p></details>
+    </div>
+    <div class="navrow"><a class="btn" href="#seat">OK, I’m in</a></div>
+  </div>
+</section>
 
 <script src="/assets/site-footer.js?v=20261110c"></script>
 
 <script>
 (function(){
+
+  var box=document.getElementById('stucktext'),fname=document.getElementById('fname');
+  var tkName=document.getElementById('tkName'),tkStuck=document.getElementById('tkStuck');
+
+  /* live ticket stub */
+  function clip(s,n){s=s.replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1).trim()+'…':s}
+  function paint(){
+    var n=clip(fname.value,28),s=clip(box.value,70);
+    tkName.textContent=n||'Your name';tkName.classList.toggle('ph',!n);
+    tkStuck.textContent=s||'Pick a card above, or type it in';tkStuck.classList.toggle('ph',!s);
+  }
+  fname.addEventListener('input',paint);box.addEventListener('input',paint);
+
+  /* MONTHLY 4: workshop start in UTC. Mon Dec 21 2026, 5:30 PM PT = Dec 22 01:30 UTC (PT is UTC-8 in winter, UTC-7 in summer) */
+  var START=Date.UTC(2026,11,22,1,30),SRC_TAG='Monthly workshop 2026-12-21';/* MONTHLY 5 */
+  var d=Math.ceil((START-Date.now())/864e5),cnt=document.getElementById('count');
+  if(d>1){document.getElementById('days').textContent=d}
+  else if(d===1){cnt.querySelector('span').textContent='day to go';document.getElementById('days').textContent='1'}
+  else{cnt.hidden=true}
+
+  /* stuck cards */
+  var ANS={
+    busy:'In 30 minutes you find the one move that points your week at revenue.',
+    solo:'In 30 minutes you pick the one task to hand off, automate or stop.',
+    idea:'In 30 minutes you pick the smallest version you can show a buyer in seven days.',
+    leads:'In 30 minutes you pick one move to fix how buyers find you.',
+    price:'In 30 minutes you try your new price on a few owners before you try it on a client.',
+    what:'That is what the 30 minutes is for. Your lowest score tells you where to start.'
+  };
+  var cards=[].slice.call(document.querySelectorAll('#cards button')),ans=document.getElementById('answer');
+  cards.forEach(function(c){
+    c.addEventListener('click',function(){
+      cards.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      ans.innerHTML='<div class="box"><p></p><a class="btn" href="#seat">I’m bringing this one</a></div>';
+      ans.querySelector('p').textContent=ANS[c.getAttribute('data-k')];
+      box.value=c.querySelector(':scope>span').textContent.replace(/\s+/g,' ').trim();
+      paint();
+    });
+  });
+
+  /* form: sends to the BizColab website-leads sheet (same Apps Script as /map/), which passes it to MailerLite */
   var EP='https://script.google.com/macros/s/AKfycbyevtVR-NIWvmwOuVxNqf04gVJs6hRGaXMPPxlKZzNFMOndRRkEBKca3im8hBu8Y9uwqA/exec';
-  var KEY='bc_workshop_v1';
-  var QS=['Can a buyer find you?','Does it all say the same thing?','Is the engine built to grow?'];
-  var SAY=['','Not at all','Rarely','Sometimes','Most of the time','Yes, every time'];
-  var MOVES=[
-    ['Search for your business the way a buyer would.','Type what you do and your city into Google and one AI assistant. Write down where you show up, then fix the first gap you see.'],
-    ['Run the 15-second test.','Ask one person outside your industry to read your homepage for 15 seconds, then tell you what you do and who it is for. Fix whatever they get wrong.'],
-    ['Find out where your clients come from.','List where your last five clients came from. Put this week into the one source that shows up most.']
-  ];
-  var steps=[].slice.call(document.querySelectorAll('.step'));
-  var LAST=steps.length-1;
-  var $=function(id){return document.getElementById(id)};
-  var st={i:0,n:'',e:'',s:[0,0,0]};
-  try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.e&&saved.s&&saved.s.length===3)st=saved}catch(x){}
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(x){}}
-  /* tracking: Google Analytics events, so starts, steps and finishes can be counted */
-  var seen={};
-  function track(name,params){try{if(window.gtag)gtag('event',name,params||{})}catch(x){}}
-  var local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  function send(kind,extra,done){
-    var p={google_key:'bizcolab-leads-2026',lead_id:'web-'+kind+'-'+Date.now(),is_test:false,user_column_data:[{column_id:'FULL_NAME',string_value:st.n},{column_id:'EMAIL',string_value:st.e}].concat(extra||[])};
-    var fin=false,go=function(){if(!fin){fin=true;if(done)done()}};
-    if(local){go();return}
-    try{fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(go,go)}catch(x){go()}
-    setTimeout(go,2500);
-  }
-
-  /* score pickers */
-  function paint(box){
-    var q=+box.dataset.q,v=st.s[q];
-    box.querySelector('.num').textContent=v||'–';
-    box.querySelector('.say').textContent=v?SAY[v]:'Pick a number';
-    box.querySelectorAll('button').forEach(function(b){b.classList.toggle('sel',+b.dataset.n===v)});
-    var nx=document.querySelector('[data-need="'+q+'"]'),h=document.querySelector('[data-hint="'+q+'"]');
-    if(nx)nx.disabled=!v;if(h)h.hidden=!!v;
-  }
-  document.querySelectorAll('.score').forEach(function(box){
-    box.innerHTML='<div class="t">Your score</div><div class="num">–</div><div class="say">Pick a number</div><div class="picks">'+
-      [1,2,3,4,5].map(function(n){return '<button type="button" data-n="'+n+'" aria-label="Score '+n+'">'+n+'</button>'}).join('')+
-      '</div><div class="ends"><span>Not at all</span><span>Yes, every time</span></div>';
-    box.addEventListener('click',function(e){
-      var b=e.target.closest('button');if(!b)return;
-      st.s[+box.dataset.q]=+b.dataset.n;save();paint(box);
-    });
-    paint(box);
-  });
-
-  function result(){
-    var low=Math.min.apply(null,st.s),k=st.s.indexOf(low);
-    $('rows').innerHTML=QS.map(function(q,j){
-      return '<div class="row'+(j===k?' low':'')+'"><span class="n">'+q+'</span><span class="track"><span class="fill" data-w="'+(st.s[j]*20)+'"></span></span><span class="v">'+st.s[j]+'</span></div>';
-    }).join('');
-    $('moveH').textContent=MOVES[k][0];
-    $('moveP').textContent=MOVES[k][1];
-    setTimeout(function(){document.querySelectorAll('#rows .fill').forEach(function(f){f.style.width=f.dataset.w+'%'})},200);
-  }
-
-  function show(n,quiet){
-    /* never land past an unanswered question */
-    if(n>0&&!st.e)n=0;
-    for(var q=0;q<3;q++){if(n>q+2&&!st.s[q]){n=q+2;break}}
-    st.i=Math.max(0,Math.min(LAST,n));save();
-    steps.forEach(function(s,k){s.classList.toggle('on',k===st.i)});
-    $('prog').hidden=st.i===0;
-    $('progT').textContent='Step '+st.i+' of '+LAST;
-    $('progFill').style.width=(st.i/LAST*100)+'%';
-    if(steps[st.i].dataset.result)result();
-    if(!quiet&&st.i>0&&!seen[st.i]){seen[st.i]=1;track('workshop_step',{step:st.i});
-      if(steps[st.i].dataset.result)track('workshop_result',{lowest:['find','message','engine'][st.s.indexOf(Math.min.apply(null,st.s))],score_find:st.s[0],score_message:st.s[1],score_engine:st.s[2]});}
-    if(!quiet)window.scrollTo(0,0);
-  }
-
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('[data-go]');if(!b||b.disabled)return;
-    show(st.i+(b.dataset.go==='next'?1:-1));
-  });
-
-  /* start: name and email first */
-  $('startForm').addEventListener('submit',function(e){
+  var f=document.getElementById('join'),err=document.getElementById('err'),ok=document.getElementById('ok'),tk=document.getElementById('ticket'),go=document.getElementById('go');
+  var local=/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)||location.protocol==='file:';
+  f.addEventListener('submit',function(e){
     e.preventDefault();
-    var n=$('fName').value.trim(),m=$('fEmail').value.trim(),okN=!!n,okM=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m);
-    $('fName').setAttribute('aria-invalid',!okN);$('fEmail').setAttribute('aria-invalid',!okM);
-    $('startErr').hidden=okN&&okM;
-    if(!okN||!okM)return;
-    st.n=n;st.e=m;save();
-    send('workshop');
-    track('workshop_start');
-    show(1);
+    var n=f.elements.name,m=f.elements.email;
+    var badN=!n.value.trim(),badM=!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
+    n.setAttribute('aria-invalid',String(badN));m.setAttribute('aria-invalid',String(badM));
+    err.hidden=!(badN||badM);if(badN||badM)return;
+    go.disabled=true;go.textContent='Saving…';
+    var p={google_key:'bizcolab-leads-2026',lead_id:'web-monthly-'+Date.now(),is_test:local,user_column_data:[
+      {column_id:'FULL_NAME',string_value:n.value.trim()},{column_id:'EMAIL',string_value:m.value.trim()},
+      {column_id:'SOURCE',string_value:SRC_TAG},{column_id:'WORKSHOP_STUCK',string_value:box.value.trim().slice(0,500)}]};
+    var fin=false,done=function(){if(fin)return;fin=true;ok.hidden=false;tk.classList.add('saved');go.textContent='Seat saved';
+      try{if(window.fbq)fbq('track','Lead',{content_name:SRC_TAG})}catch(x){}
+      try{if(window.gtag)gtag('event','generate_lead',{form:'monthly-workshop',source:SRC_TAG})}catch(x){}};
+    if(local){done();return}
+    try{fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(done,done)}catch(x){done()}
+    setTimeout(done,2500);
   });
 
-  /* end: one click, no retyping */
-  $('snapBtn').addEventListener('click',function(){
-    var b=this;b.disabled=true;b.textContent='Sending…';
-    track('workshop_snapshot_request');
-    send('audit',[{column_id:'WORKSHOP_SCORES',string_value:'Find '+st.s[0]+', Message '+st.s[1]+', Engine '+st.s[2]}],function(){
-      location.href='/thanks/?src=audit&n='+encodeURIComponent(st.n.split(' ')[0]);
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* v6: hero banner drifts with the cursor, warm light follows */
+  var hero=document.querySelector('.hero'),hm=hero.querySelector('.hero-media');
+  if(!RM&&window.matchMedia('(hover:hover)').matches){
+    hero.addEventListener('pointermove',function(e){
+      var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      hm.style.setProperty('--px',((.5-x)*20).toFixed(1)+'px');hm.style.setProperty('--py',((.5-y)*12).toFixed(1)+'px');
+      hero.style.setProperty('--mx',(x*100).toFixed(1)+'%');hero.style.setProperty('--my',(y*100).toFixed(1)+'%');
     });
-  });
-  $('bookBtn').addEventListener('click',function(){track('workshop_book_call')});
-  $('again').addEventListener('click',function(){
-    st={i:0,n:'',e:'',s:[0,0,0]};save();
-    $('fName').value='';$('fEmail').value='';
-    document.querySelectorAll('.score').forEach(paint);
-    show(0);
-  });
+    hero.addEventListener('pointerleave',function(){hm.style.setProperty('--px','0px');hm.style.setProperty('--py','0px')});
+  }
 
-  var tk=$('ticker');tk.innerHTML+=tk.innerHTML;
+  /* v6: the agenda plays out on the call */
+  var STEPS=[
+    {t:'3 min',at:'Minutes 0–3',cap:'What you said you’re stuck on',speak:[0],tags:{}},
+    {t:'5 min',at:'Minutes 3–8',cap:'What we’ve learned from BizColab cohorts',speak:[0],tags:{}},
+    {t:'7 min',at:'Minutes 8–15',cap:'Inside the cohort: how it works and what owners work on',speak:[0],tags:{}},
+    {t:'7 min',at:'Minutes 15–22',cap:'Your business check: score five areas, find your lowest',speak:[],tags:{1:'Lowest: offer',2:'Lowest: time',3:'Lowest: sales',4:'Lowest: message',5:'Lowest: found'}},
+    {t:'6 min',at:'Minutes 22–28',cap:'Your questions: post a challenge in the chat, Michael answers live',speak:[0],tags:{2:'💬 Asked',4:'💬 Asked',5:'💬 Asked'}},
+    {t:'2 min',at:'Minutes 28–30',cap:'Your invite to the next cohort',speak:[0],tags:{}}
+  ];
+  var tilesEl=document.getElementById('tiles'),tiles=[].slice.call(tilesEl.children);
+  var rows=[].slice.call(document.querySelectorAll('#rows .row')),segs=[].slice.call(document.querySelectorAll('#bar i'));
+  var cap=document.getElementById('callCap'),clock=document.getElementById('callClock'),cur=-1,play=null,resume=null;
+  function step(i){
+    if(i===cur)return;cur=i;var s=STEPS[i];
+    tiles.forEach(function(t,k){t.classList.toggle('speak',s.speak.indexOf(k)>-1);t.querySelector('.tag').textContent=s.tags[k]||''});
+    tilesEl.classList.toggle('focus',s.speak.length>0);
+    rows.forEach(function(r,k){r.classList.toggle('on',k===i)});
+    segs.forEach(function(g,k){g.classList.toggle('on',k===i)});
+    cap.innerHTML='<b></b>';cap.firstChild.textContent=s.t;cap.appendChild(document.createTextNode(s.cap));
+    clock.textContent=s.at;
+  }
+  function start(){if(RM||play)return;play=setInterval(function(){step((cur+1)%STEPS.length)},3400)}
+  function stop(){clearInterval(play);play=null;clearTimeout(resume);resume=setTimeout(start,9000)}
+  function pick(i){stop();step(i)}
+  rows.forEach(function(r,i){
+    r.addEventListener('mouseenter',function(){pick(i)});
+    r.addEventListener('click',function(){pick(i)});
+    r.addEventListener('focus',function(){pick(i)});
+    r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i)}});
+  });
+  segs.forEach(function(g,i){g.addEventListener('mouseenter',function(){pick(i)});g.addEventListener('click',function(){pick(i)})});
+  tilesEl.addEventListener('mouseenter',stop);
+  step(0);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){start()}else{clearInterval(play);play=null}})},{threshold:.35}).observe(document.getElementById('call'));
+  }else{start()}
 
   /* no-widows pass: bind the last two words of every text block so no line holds a single word */
-  document.querySelectorAll('h1,h2,h3,p,li').forEach(function(el){
+  document.querySelectorAll('h1,h2,h3,p,li,summary,.cards b,.cards button>span').forEach(function(el){
+    if(el.closest('#answer')||el.closest('.stub')||el.closest('.call'))return;
     var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),lastN=null,n;
     while(n=w.nextNode()){if(n.nodeValue.trim())lastN=n}
     if(!lastN)return;
@@ -405,10 +835,7 @@ h2{font-size:clamp(30px,4.6vw,52px);font-weight:700;letter-spacing:-.045em;line-
     lastN.nodeValue=t.slice(0,cut);
     lastN.parentNode.insertBefore(span,lastN.nextSibling);
   });
-
-  show(st.i,true);
 })();
 </script>
-<script src="/assets/scroll-progress.js" defer></script>
 </body>
 </html>
