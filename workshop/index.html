@@ -202,7 +202,15 @@ mark{background:linear-gradient(transparent 56%,#ffd3a1 56%);color:inherit;font-
 .join textarea{grid-column:1/-1;min-height:84px;resize:vertical}
 .join input:focus,.join textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
 .join input[aria-invalid=true]{border-color:#e5484d}
-.join .btn,.join .err,.join .ok{grid-column:1/-1}
+.join .btn,.join .err,.join .ok,.join .full{grid-column:1/-1}
+.picks{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 0;padding:0;border:0;min-width:0}
+.picks legend{float:left;grid-column:1/-1;width:100%;margin-bottom:8px;padding:0;font-size:14.5px;font-weight:600;color:var(--ink)}
+.join .picks label{grid-column:auto;display:flex;align-items:center;gap:10px;margin:0;padding:12px 14px;border:1px solid #cfd5df;border-radius:12px;font-size:15.5px;font-weight:500;line-height:1.3;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.join .picks input{flex:none;width:20px;height:20px;margin:0;padding:0;accent-color:var(--blue)}
+.join .picks label:has(input:checked){border-color:var(--blue);background:#eef3ff}
+.join .picks.bad label{border-color:#e5484d}
+.join .opt{font-weight:500;color:var(--muted)}
+.hp{position:absolute!important;left:-9999px;width:1px!important;height:1px;opacity:0}
 .join .btn{margin-top:8px}
 .err{font-size:14.5px;font-weight:600;color:#c4320a}
 .ok{font-size:16.5px;font-weight:600;color:var(--blue)}
@@ -262,6 +270,7 @@ footer a{color:rgba(255,255,255,.7)}
 }
 @media(max-width:540px){
   .cards{grid-template-columns:1fr}
+  .picks{grid-template-columns:1fr}
   .cards button{min-height:0}
 }
 
@@ -648,11 +657,24 @@ footer a{color:rgba(255,255,255,.7)}
         <h3>Thirty minutes. See how the cohort&nbsp;works.</h3>
         <p class="hint">We’ll email you the Google Meet link right&nbsp;away.</p>
         <form class="join" id="join" novalidate>
-          <input type="text" name="name" id="fname" placeholder="First name" autocomplete="given-name" aria-label="First name" required>
-          <input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>
-          <label for="stucktext">Where are you&nbsp;stuck?</label>
+          <input type="text" name="first" id="fname" placeholder="First name" autocomplete="given-name" aria-label="First name" required>
+          <input type="text" name="last" id="lname" placeholder="Last name" autocomplete="family-name" aria-label="Last name" required>
+          <input class="full" type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>
+          <label for="biz">Your business, in one&nbsp;line</label>
+          <input class="full" type="text" id="biz" name="business" placeholder="What you sell, and who buys it" autocomplete="organization" required>
+          <fieldset class="picks" id="picks">
+            <legend>Where are you stuck? Tick any that&nbsp;fit.</legend>
+            <label><input type="checkbox" value="Busy, but flat" data-k="busy"><span>Busy, but&nbsp;flat</span></label>
+            <label><input type="checkbox" value="Doing it all" data-k="solo"><span>Doing it&nbsp;all</span></label>
+            <label><input type="checkbox" value="Idea on the shelf" data-k="idea"><span>Idea on the&nbsp;shelf</span></label>
+            <label><input type="checkbox" value="Where's the next client?" data-k="leads"><span>Where’s the next&nbsp;client?</span></label>
+            <label><input type="checkbox" value="Undercharging" data-k="price"><span>Undercharging</span></label>
+            <label><input type="checkbox" value="No clear next step" data-k="what"><span>No clear next&nbsp;step</span></label>
+          </fieldset>
+          <label for="stucktext">Or say it in your own&nbsp;words <span class="opt">(optional)</span></label>
           <textarea id="stucktext" name="stuck" placeholder="One sentence is plenty."></textarea>
-          <p class="err" id="err" hidden>Please add your name and a valid&nbsp;email.</p>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="err" id="err" hidden>Please add your name, email and business, and tick a box or tell us where you’re&nbsp;stuck.</p>
           <button class="btn" type="submit" id="go">Save my free&nbsp;seat</button>
           <p class="ok" id="ok" hidden>You’re in. Check your email for the Google Meet&nbsp;link.</p>
         </form>
@@ -710,17 +732,20 @@ footer a{color:rgba(255,255,255,.7)}
 <script>
 (function(){
 
-  var box=document.getElementById('stucktext'),fname=document.getElementById('fname');
+  var box=document.getElementById('stucktext'),fname=document.getElementById('fname'),lname=document.getElementById('lname'),biz=document.getElementById('biz');
+  var picks=[].slice.call(document.querySelectorAll('#picks input'));
+  function picked(){return picks.filter(function(p){return p.checked}).map(function(p){return p.value})}
   var tkName=document.getElementById('tkName'),tkStuck=document.getElementById('tkStuck');
 
   /* live ticket stub */
   function clip(s,n){s=s.replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1).trim()+'…':s}
   function paint(){
-    var n=clip(fname.value,28),s=clip(box.value,70);
+    var n=clip(fname.value+' '+lname.value,28),s=clip(picked().join(', ')||box.value,70);
     tkName.textContent=n||'Your name';tkName.classList.toggle('ph',!n);
     tkStuck.textContent=s||'Pick a card above, or type it in';tkStuck.classList.toggle('ph',!s);
   }
-  fname.addEventListener('input',paint);box.addEventListener('input',paint);
+  [fname,lname,box].forEach(function(x){x.addEventListener('input',paint)});
+  picks.forEach(function(p){p.addEventListener('change',function(){document.getElementById('picks').classList.remove('bad');paint()})});
 
   /* MONTHLY 4: workshop start in UTC. Mon Dec 21 2026, 5:30 PM PT = Dec 22 01:30 UTC (PT is UTC-8 in winter, UTC-7 in summer) */
   var START=Date.UTC(2026,11,22,1,30),SRC_TAG='Monthly workshop 2026-12-21';/* MONTHLY 5 */
@@ -745,30 +770,39 @@ footer a{color:rgba(255,255,255,.7)}
       c.setAttribute('aria-pressed','true');
       ans.innerHTML='<div class="box"><p></p><a class="btn" href="#seat">I’m bringing this one</a></div>';
       ans.querySelector('p').textContent=ANS[c.getAttribute('data-k')];
-      box.value=c.querySelector(':scope>span').textContent.replace(/\s+/g,' ').trim();
+      picks.forEach(function(p){if(p.getAttribute('data-k')===c.getAttribute('data-k'))p.checked=true});
       paint();
     });
   });
 
-  /* form: sends to the BizColab website-leads sheet (same Apps Script as /map/), which passes it to MailerLite */
+  /* form: sends to the BizColab leads sheet (same Apps Script as /map/, which also emails Michael) and to the lead worker,
+     which saves the intake answers in MailerLite and joins the workshop group (that starts the confirmation email) */
+  var WK='https://bizcolab-lead-followup.blue-block-4243.workers.dev/workshop';
   var EP='https://script.google.com/macros/s/AKfycbyevtVR-NIWvmwOuVxNqf04gVJs6hRGaXMPPxlKZzNFMOndRRkEBKca3im8hBu8Y9uwqA/exec';
   var f=document.getElementById('join'),err=document.getElementById('err'),ok=document.getElementById('ok'),tk=document.getElementById('ticket'),go=document.getElementById('go');
   var local=/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)||location.protocol==='file:';
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    var n=f.elements.name,m=f.elements.email;
-    var badN=!n.value.trim(),badM=!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
-    n.setAttribute('aria-invalid',String(badN));m.setAttribute('aria-invalid',String(badM));
-    err.hidden=!(badN||badM);if(badN||badM)return;
+    var m=f.elements.email,pk=picked(),pf=document.getElementById('picks');
+    var bad=[fname,lname,biz].map(function(x){var b=!x.value.trim();x.setAttribute('aria-invalid',String(b));return b});
+    var badM=!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim()),badS=!pk.length&&!box.value.trim();
+    m.setAttribute('aria-invalid',String(badM));pf.classList.toggle('bad',badS);
+    var any=bad.indexOf(true)>-1||badM||badS;err.hidden=!any;if(any)return;
+    var first=fname.value.trim(),last=lname.value.trim(),bz=biz.value.trim().slice(0,200),txt=box.value.trim().slice(0,400);
     go.disabled=true;go.textContent='Saving…';
     var p={google_key:'bizcolab-leads-2026',lead_id:'web-monthly-'+Date.now(),is_test:local,user_column_data:[
-      {column_id:'FULL_NAME',string_value:n.value.trim()},{column_id:'EMAIL',string_value:m.value.trim()},
-      {column_id:'SOURCE',string_value:SRC_TAG},{column_id:'WORKSHOP_STUCK',string_value:box.value.trim().slice(0,500)}]};
+      {column_id:'FULL_NAME',string_value:first+' '+last},{column_id:'FIRST_NAME',string_value:first},{column_id:'LAST_NAME',string_value:last},
+      {column_id:'EMAIL',string_value:m.value.trim()},{column_id:'COMPANY_NAME',string_value:bz},{column_id:'SOURCE',string_value:SRC_TAG},
+      {column_id:'WORKSHOP_STUCK',string_value:['Business: '+bz,pk.length?'Ticked: '+pk.join(', '):'',txt?'In their words: '+txt:''].filter(Boolean).join(' | ')}]};
+    var w={first:first,last:last,email:m.value.trim(),business:bz,picks:pk,stuck:txt,tag:SRC_TAG,website:f.elements.website.value};
     var fin=false,done=function(){if(fin)return;fin=true;ok.hidden=false;tk.classList.add('saved');go.textContent='Seat saved';
       try{if(window.fbq)fbq('track','Lead',{content_name:SRC_TAG})}catch(x){}
       try{if(window.gtag)gtag('event','generate_lead',{form:'monthly-workshop',source:SRC_TAG})}catch(x){}};
     if(local){done();return}
-    try{fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(done,done)}catch(x){done()}
+    try{Promise.all([
+      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}),
+      fetch(WK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(w)})
+    ]).then(done,done)}catch(x){done()}
     setTimeout(done,2500);
   });
 
