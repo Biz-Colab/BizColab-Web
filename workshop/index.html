@@ -777,10 +777,10 @@ footer a{color:rgba(255,255,255,.7)}
     });
   });
 
-  /* form: sends to the BizColab leads sheet (same Apps Script as /map/, which also emails Michael) and to the lead worker,
-     which saves the intake answers in MailerLite and joins the workshop group (that starts the confirmation email) */
+  /* form: sends to the "BizColab Workshop Sign-ups" Apps Script (michael@bizcolab.com: saves the row, emails Michael,
+     sends the calendar invite, the confirmation and the reminders) and to the lead worker (adds them to BizColab MailerLite) */
   var WK='https://bizcolab-lead-followup.blue-block-4243.workers.dev/workshop';
-  var EP='https://script.google.com/macros/s/AKfycbyevtVR-NIWvmwOuVxNqf04gVJs6hRGaXMPPxlKZzNFMOndRRkEBKca3im8hBu8Y9uwqA/exec';
+  var EP='https://script.google.com/macros/s/AKfycby8QEgoN8iqJMbDIXnDiC8C_oFz6MxWNRVwWzv9IM08cW18287aRhrJekcaO1kPGca0/exec';
   var f=document.getElementById('join'),err=document.getElementById('err'),ok=document.getElementById('ok'),tk=document.getElementById('ticket'),go=document.getElementById('go');
   var local=/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)||location.protocol==='file:';
   f.addEventListener('submit',function(e){
@@ -792,17 +792,13 @@ footer a{color:rgba(255,255,255,.7)}
     var any=bad.indexOf(true)>-1||badM||badS;err.hidden=!any;if(any)return;
     var first=fname.value.trim(),last=lname.value.trim(),bz=biz.value.trim().slice(0,200),txt=box.value.trim().slice(0,400);
     go.disabled=true;go.textContent='Saving…';
-    var p={google_key:'bizcolab-leads-2026',lead_id:'web-monthly-'+Date.now(),is_test:local,user_column_data:[
-      {column_id:'FULL_NAME',string_value:first+' '+last},{column_id:'FIRST_NAME',string_value:first},{column_id:'LAST_NAME',string_value:last},
-      {column_id:'EMAIL',string_value:m.value.trim()},{column_id:'COMPANY_NAME',string_value:bz},{column_id:'SOURCE',string_value:SRC_TAG},
-      {column_id:'WORKSHOP_STUCK',string_value:['Business: '+bz,pk.length?'Ticked: '+pk.join(', '):'',txt?'In their words: '+txt:''].filter(Boolean).join(' | ')}]};
     var w={first:first,last:last,email:m.value.trim(),business:bz,picks:pk,stuck:txt,tag:SRC_TAG,website:f.elements.website.value};
     var fin=false,done=function(){if(fin)return;fin=true;ok.hidden=false;tk.classList.add('saved');go.textContent='Seat saved';
       try{if(window.fbq)fbq('track','Lead',{content_name:SRC_TAG})}catch(x){}
       try{if(window.gtag)gtag('event','generate_lead',{form:'monthly-workshop',source:SRC_TAG})}catch(x){}};
     if(local){done();return}
     try{Promise.all([
-      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}),
+      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(w)}),
       fetch(WK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(w)})
     ]).then(done,done)}catch(x){done()}
     setTimeout(done,2500);
