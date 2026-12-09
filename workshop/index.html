@@ -751,6 +751,7 @@ footer a{color:rgba(255,255,255,.7)}
 
   /* MONTHLY 4: workshop start in UTC. Mon Dec 21 2026, 5:30 PM PT = Dec 22 01:30 UTC (PT is UTC-8 in winter, UTC-7 in summer) */
   var START=Date.UTC(2026,11,22,1,30),SRC_TAG='Monthly workshop 2026-12-21';/* MONTHLY 5 */
+  var SRC=(function(){try{var q=new URLSearchParams(location.search),v=(q.get('src')||q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,20);return v?' · '+v:''}catch(x){return ''}})();
   var d=Math.ceil((START-Date.now())/864e5),cnt=document.getElementById('count');
   if(d>1){document.getElementById('days').textContent=d}
   else if(d===1){cnt.querySelector('span').textContent='day to go';document.getElementById('days').textContent='1'}
@@ -792,7 +793,7 @@ footer a{color:rgba(255,255,255,.7)}
     var any=bad.indexOf(true)>-1||badM||badS;err.hidden=!any;if(any)return;
     var first=fname.value.trim(),last=lname.value.trim(),bz=biz.value.trim().slice(0,200),txt=box.value.trim().slice(0,400);
     go.disabled=true;go.textContent='Saving…';
-    var w={first:first,last:last,email:m.value.trim(),business:bz,picks:pk,stuck:txt,tag:SRC_TAG,website:f.elements.website.value};
+    var w={first:first,last:last,email:m.value.trim(),business:bz,picks:pk,stuck:txt,tag:SRC_TAG+SRC,website:f.elements.website.value};
     var fin=false,done=function(){if(fin)return;fin=true;ok.hidden=false;tk.classList.add('saved');go.textContent='Seat saved';
       try{if(window.fbq)fbq('track','Lead',{content_name:SRC_TAG})}catch(x){}
       try{if(window.gtag)gtag('event','generate_lead',{form:'monthly-workshop',source:SRC_TAG})}catch(x){}};
