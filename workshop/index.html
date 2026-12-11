@@ -335,6 +335,8 @@ footer a{color:rgba(255,255,255,.7)}
 .tile{position:relative;aspect-ratio:16/10;border-radius:13px;overflow:hidden;background:#1a1d24;transition:transform .4s cubic-bezier(.2,.7,.2,1),filter .45s,box-shadow .4s}
 .tile::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px transparent;transition:box-shadow .3s;pointer-events:none}
 .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile .mono{position:absolute;inset:0;display:grid;place-items:center;padding-bottom:14px;background:linear-gradient(150deg,#1f2a44 0%,#141a2a 100%);color:rgba(255,255,255,.88);font-size:clamp(22px,3.4vw,34px);font-weight:600;letter-spacing:.02em}
+.tile:nth-child(odd) .mono{background:linear-gradient(150deg,#16306b 0%,#0e1d42 100%)}
 .tile:hover{transform:translateY(-3px);box-shadow:0 18px 38px -10px rgba(0,0,0,.7);filter:none!important;z-index:1}
 .tile:hover img{transform:scale(1.06)}
 .tile:hover::after{box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
@@ -515,7 +517,6 @@ footer a{color:rgba(255,255,255,.7)}
   <div class="wrap">
     <p class="say">You can’t get better at something without <em>feedback and&nbsp;pushback.</em></p>
     <p class="sub">A book won’t push back. Five owners&nbsp;will.</p>
-    <figure class="gq"><blockquote>“We all need people who will give us&nbsp;feedback.<br> That’s how we&nbsp;improve.”</blockquote><figcaption>Bill Gates, TED Talks Education,&nbsp;2013</figcaption></figure>
   </div>
 </div>
 
@@ -565,11 +566,11 @@ footer a{color:rgba(255,255,255,.7)}
       <div class="call-top"><span class="live">Live monthly workshop</span><span id="callClock">Minutes&nbsp;0–3</span></div>
       <div class="tiles" id="tiles">
         <div class="tile"><img src="img/z-michael.jpg" alt="Michael on the call, waving hello" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Michael&nbsp;· host</span></div>
-        <div class="tile"><img src="img/z1.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Podcast host</span></div>
-        <div class="tile"><img src="img/z2.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Physical therapist</span></div>
-        <div class="tile"><img src="img/z3.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Career design founder</span></div>
-        <div class="tile"><img src="img/z4.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Fiddle school founder</span></div>
-        <div class="tile"><img src="img/z5.jpg" alt="Illustrative participant (AI-generated)" loading="lazy"><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Wellness practice founder</span></div>
+        <div class="tile"><span class="mono" aria-hidden="true">PH</span><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Podcast host</span></div>
+        <div class="tile"><span class="mono" aria-hidden="true">PT</span><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Physical therapist</span></div>
+        <div class="tile"><span class="mono" aria-hidden="true">CD</span><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Career design founder</span></div>
+        <div class="tile"><span class="mono" aria-hidden="true">FS</span><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Fiddle school founder</span></div>
+        <div class="tile"><span class="mono" aria-hidden="true">WP</span><span class="tag"></span><span class="nm"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg><span class="eq"><i></i><i></i><i></i></span>Wellness practice founder</span></div>
       </div>
       <div class="call-bar">
         <p class="call-cap" id="callCap" aria-live="polite"><b>3 min</b>What you said you’re stuck&nbsp;on</p>
@@ -580,7 +581,7 @@ footer a{color:rgba(255,255,255,.7)}
         </div>
       </div>
     </div>
-    <p class="call-note">Hover or tap a step to see what happens. Job titles are from a real cohort. Apart from Michael, the faces are AI-generated stand-ins, not the&nbsp;members.</p>
+    <p class="call-note">Hover or tap a step to see what happens. Job titles are from a real cohort. We show titles, not faces or names, to keep members&nbsp;private.</p>
     <div class="bar" id="bar" role="img" aria-label="The 30 minutes: Michael presents for 15 minutes, you do the business check for 7, Michael answers chat questions for 6, then a 2-minute invite to the next cohort">
       <i class="me" style="flex:3">3</i>
       <i class="me" style="flex:5">5</i>
@@ -643,11 +644,11 @@ footer a{color:rgba(255,255,255,.7)}
 <section class="dark center seat-sec" id="seat">
   <div class="wrap">
     <h2>Bring the thing <em>you’re stuck&nbsp;on.</em></h2>
-    <p class="lead">Michael reads every answer before the workshop and may answer yours&nbsp;live.</p>
+    <p class="lead">Six seats, so every question gets answered. Michael reads every answer before the workshop and may answer yours&nbsp;live.</p>
     <div class="ticket" id="ticket">
       <div class="stub">
         <span class="stamp" aria-hidden="true">Seat saved</span>
-        <p class="admit">Admit one&nbsp;· No cost</p>
+        <p class="admit">Admit one&nbsp;· No cost&nbsp;· 6&nbsp;seats</p>
         <p class="big">Mon, Dec&nbsp;21<!-- MONTHLY 3 --><small>5:30&nbsp;PM PT&nbsp;· 8:30&nbsp;PM ET&nbsp;· Google&nbsp;Meet</small></p>
         <div class="count" id="count"><b id="days">14</b><span>days to&nbsp;go</span></div>
         <dl>
@@ -720,6 +721,7 @@ footer a{color:rgba(255,255,255,.7)}
     <div class="faq">
       <details><summary>Can 30 minutes really change a&nbsp;year?</summary><p>Not by itself. It shows you where to start. The year changes when you do the&nbsp;work.</p></details>
       <details><summary>Will you answer my&nbsp;question?</summary><p>Post it in the chat. Michael answers as many as time allows, and the rest go in the&nbsp;recap.</p></details>
+      <details><summary>I read books and listen to podcasts. Why&nbsp;come?</summary><p>A book can’t look at your business. Here you score your own business, see where it’s weakest, and get your question answered&nbsp;live.</p></details>
       <details><summary>Why a group instead of one-on-one advice?</summary><p>One advisor sees your business one way. A few owners see it a few ways, and they’ve been where you&nbsp;are.</p></details>
       <details><summary>Do I have to&nbsp;talk?</summary><p>No. Michael does the talking. You type in the chat, camera on or&nbsp;off.</p></details>
       <details><summary>Is it&nbsp;recorded?</summary><p>No. The call is transcribed so Michael can write the&nbsp;recap.</p></details>
