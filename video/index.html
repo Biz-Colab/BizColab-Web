@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-55HDKWHJ0E"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-55HDKWHJ0E');</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BizColab in one minute</title>
+<meta name="description" content="A one-minute look at the BizColab cohort: six owners, four Mondays, one page, and a community that stays with you after." />
+<link rel="canonical" href="https://bizcolab.com/video/" />
+<meta property="og:type" content="video.other" />
+<meta property="og:site_name" content="BizColab" />
+<meta property="og:title" content="BizColab in one minute" />
+<meta property="og:description" content="Six owners, four Mondays, one page, and a community that stays with you after." />
+<meta property="og:url" content="https://bizcolab.com/video/" />
+<meta property="og:image" content="https://bizcolab.com/video/poster.jpg" />
+<meta property="og:video" content="https://bizcolab.com/social/video/bizcolab-cohort-overview.mp4" />
+<meta property="og:video:type" content="video/mp4" />
+<meta property="og:video:width" content="1920" />
+<meta property="og:video:height" content="1080" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0a0a;--muted:#6e6e73;--blue:#0a57ff;--blue-hi:#6fa0ff;--orange:#ff8c1a;--line:#e6e9ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Geist',system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff 0%,#f5f5f7 100%);min-height:100vh;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.topbar{position:sticky;top:0;z-index:20;height:50px;background:rgba(7,8,11,.82);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .wrap{height:50px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{font-size:18px;font-weight:700;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.brand span{color:var(--blue-hi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 26px;border-radius:999px;background:var(--orange);color:#111;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}
+.btn.sm{height:34px;padding:0 16px;font-size:14px}
+.btn.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+main{padding:64px 0 90px;text-align:center}
+.label{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+h1{margin-top:14px;font-size:clamp(36px,5.4vw,60px);font-weight:800;letter-spacing:-.045em;line-height:1.04;text-wrap:balance}
+h1 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--blue)}
+.lead{margin:16px auto 0;max-width:640px;font-size:19px;line-height:1.5;color:var(--muted);text-wrap:balance}
+.player{margin:40px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(10,30,80,.18);background:#07080b;aspect-ratio:16/9}
+.player video{display:block;width:100%;height:100%}
+.navrow{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:36px;flex-wrap:wrap}
+.small{margin-top:14px;font-size:15px;color:var(--muted)}
+.nw{white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://bizcolab.com/">Biz<span>Colab</span></a>
+    <div><a class="btn sm" href="/join/">Join the next cohort</a></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="label">BizColab in one minute</p>
+    <h1>For founders ready to take it <em>further.</em></h1>
+    <p class="lead">Six owners, four Mondays, one page, and a community that stays with you after.</p>
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="poster.jpg">
+        <source src="../social/video/bizcolab-cohort-overview.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="navrow">
+      <a class="btn" href="/join/">Join the next cohort</a>
+      <a class="btn ghost" href="/workshop/">Try the free workshop</a>
+    </div>
+    <p class="small">A new cohort starts every month. Six seats each.</p>
+  </div>
+</main>
+<script>
+document.querySelectorAll('h1,p').forEach(function(el){
+  var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),lastN=null,n;
+  while(n=w.nextNode()){if(n.nodeValue.trim())lastN=n}
+  if(!lastN)return;
+  var t=lastN.nodeValue,m=t.match(/(\S+)\s+(\S+\s*)$/);
+  if(!m)return;
+  var span=document.createElement('span');span.className='nw';span.textContent=m[0];
+  lastN.nodeValue=t.slice(0,t.length-m[0].length);lastN.parentNode.insertBefore(span,lastN.nextSibling);
+});
+</script>
+</body>
+</html>
