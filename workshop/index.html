@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-footer.css?v=20261110c">
 <style>
 :root{--black:#07080b;--panel:#12141a;--edge:#262a34;--ink:#0a0a0a;--ink-2:#1d1d1f;--muted:#6e6e73;--line:#e6e9ef;--paper:#fff;--paper-2:#f5f5f7;--blue:#0a57ff;--blue-hi:#6fa0ff;--orange:#ff8c1a;--body:rgba(29,29,31,.78);--dim:rgba(255,255,255,.72)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -485,7 +486,7 @@ footer a{color:rgba(255,255,255,.7)}
   <div class="wrap">
     <p class="label hero-label">Monthly workshop for&nbsp;founders</p>
     <h1><span class="nw">Could 30 minutes</span> <span class="nw">change <em>your&nbsp;2027?</em></span></h1>
-    <p class="lead">See how the BizColab cohort&nbsp;works.<br class="br-d"> Find the part of your business that needs work&nbsp;first.</p>
+    <p class="lead">Build your 2027 roadmap,&nbsp;live.<br class="br-d"> Your number, your one offer and your next three&nbsp;moves.</p>
     <p class="when"><b>Next: Monday, December&nbsp;21</b><!-- MONTHLY 2 --><i>5:30&nbsp;PM PT&nbsp;· 8:30&nbsp;PM ET&nbsp;· On Google&nbsp;Meet</i></p>
     <div class="navrow">
       <a class="btn" href="#seat">Save my seat</a>
@@ -861,7 +862,7 @@ footer a{color:rgba(255,255,255,.7)}
 
   /* no-widows pass: bind the last two words of every text block so no line holds a single word */
   document.querySelectorAll('h1,h2,h3,p,li,summary,.cards b,.cards button>span').forEach(function(el){
-    if(el.closest('#answer')||el.closest('.stub')||el.closest('.call'))return;
+    if(el.closest('#answer')||el.closest('.stub')||el.closest('.call')||el.closest('#bcxFoot'))return;
     var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),lastN=null,n;
     while(n=w.nextNode()){if(n.nodeValue.trim())lastN=n}
     if(!lastN)return;
