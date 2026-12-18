@@ -9,6 +9,7 @@
     ['/#cohort', 'The cohort'],
     ['/saturday/', 'Saturday Cohort'],
     ['/workshop/', 'Monthly workshop'],
+    ['/teams/', 'For teams'],
     ['/accelerate/', 'Accelerate'],
     ['/principles/', 'Principles'],
     ['/audit/', 'Business audit'],
